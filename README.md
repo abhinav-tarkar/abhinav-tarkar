@@ -12,6 +12,7 @@ Now I turn what breaks in operations into product decisions, back them with publ
 [![Portfolio](https://img.shields.io/badge/Portfolio-abhinavspambox.github.io-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://abhinavspambox.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhinav_Tarkar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinavtarkar/)
 [![X](https://img.shields.io/badge/X-@tarkar__abhinavv-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/tarkar_abhinavv)
+[![CV](https://img.shields.io/badge/Download-CV_(PDF)-7c3aed?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://abhinavspambox.github.io/cv/Abhinav-Tarkar-CV.pdf)
 
 📍 Noida, India · 🎯 Open to **Product Analyst**, **APM** and **Product Operations** roles
 
