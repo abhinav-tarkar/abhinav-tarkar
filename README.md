@@ -7,7 +7,7 @@
 I processed credit-card loan products at **Axis Bank** and handled **500+ customer conversations a month** in customer care.<br>
 Now I turn what breaks in operations into product decisions, back them with public data, and ship the tools myself.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-abhinavspambox.github.io-0d1117?style=for-the-badge&logo=githubpages&logoColor=white)](https://abhinavspambox.github.io/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-abhinavspambox.github.io-0d1117?style=for-the-badge&logo=github&logoColor=white)](https://abhinavspambox.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abhinav_Tarkar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhinavtarkar/)
 [![X](https://img.shields.io/badge/X-@tarkar__abhinavv-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/tarkar_abhinavv)
 
@@ -67,7 +67,7 @@ Each project starts from public RBI / NPCI data, names the problem, and proposes
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=githubpages&logoColor=white)
+![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=github&logoColor=white)
 
 ## 📬 Get in touch
 
