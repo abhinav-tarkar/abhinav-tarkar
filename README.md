@@ -1,8 +1,10 @@
 <div align="center">
 
-# Hi, I'm Abhinav Kumar Tarkar 👋
+<img src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:2747d0,55:7c3aed,100:f5a524&text=Abhinav%20Kumar%20Tarkar&fontColor=ffffff&fontSize=44&fontAlignY=36&desc=Payments%20%26%20Cards%20Product%20%C2%B7%20Builder%20of%20free%20tools&descAlignY=58&descSize=16" alt="Abhinav Kumar Tarkar — Payments & Cards Product · Builder of free tools" width="100%">
 
-### Aspiring Product Manager · Payments & Cards · Builder of free, open-source tools
+<a href="https://abhinavspambox.github.io/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=7C93FF&center=true&vCenter=true&width=620&lines=I+build+payments+products;I+ship+free+tools+people+actually+use;I+back+decisions+with+public+RBI+%26+NPCI+data" alt="I build payments products · I ship free tools people actually use · I back decisions with public RBI & NPCI data"></a>
+
+# Hi, I'm Abhinav 👋
 
 I processed credit-card loan products at **Axis Bank** and handled **500+ customer conversations a month** in customer care.<br>
 Now I turn what breaks in operations into product decisions, back them with public data, and ship the tools myself.
@@ -16,6 +18,14 @@ Now I turn what breaks in operations into product decisions, back them with publ
 </div>
 
 ---
+
+## ⭐ Featured: Expert Copilot
+
+<a href="https://abhinavspambox.github.io/expert-copilot-app/"><img src="https://abhinavspambox.github.io/projects/expert-copilot/demo.jpg" alt="Expert Copilot auditing a GST invoice: intake, PASS/WARNING/FAIL checklist and sign-off panels" width="100%"></a>
+
+**A guided compliance workspace that lets a $15-an-hour operator audit paperwork like an expert.** Pick a playbook (GST invoice + MSME, rental agreement, insurance claim), paste or upload a document, and every rule comes back **PASS / WARNING / FAIL** with the exact line it relies on. Code checks what code can (GSTIN checksum, invoice number, IGST vs CGST+SGST); free AI tiers handle judgement calls with automatic fallback. Runs for ₹0.
+
+[![Open the app](https://img.shields.io/badge/Open_the_app-→-2747d0?style=for-the-badge)](https://abhinavspambox.github.io/expert-copilot-app/)
 
 ## 🚀 Open-source products
 
@@ -67,7 +77,14 @@ Each project starts from public RBI / NPCI data, names the problem, and proposes
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-222222?style=flat-square&logo=github&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare_Pages-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+
+## 📈 GitHub activity
+
+<p align="center"><a href="https://github.com/abhinavspambox"><img src="https://ghchart.rshah.org/7c3aed/abhinavspambox" alt="Abhinav's GitHub contribution chart" width="100%"></a></p>
 
 ## 📬 Get in touch
 
