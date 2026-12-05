@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="India Payments Data: Clean, source-linked CSVs of India's card and UPI statistics, with a validator that runs on every push.">
+<defs>
+  <linearGradient id="gindiapl" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#2747d0"/><stop offset=".55" stop-color="#7c3aed"/><stop offset="1" stop-color="#c26a00"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-0.25 0; 0.25 0; -0.25 0" dur="9s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="bindiapl" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#2747d0"/><stop offset=".5" stop-color="#7c3aed"/><stop offset="1" stop-color="#c26a00"/>
+  </linearGradient>
+  <filter id="blurindiapl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="46"/></filter>
+  <pattern id="gridindiapl" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#1b2a6b" stroke-opacity=".05"/></pattern>
+  <linearGradient id="bgindiapl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f4f6ff"/></linearGradient>
+  <clipPath id="cindiapl"><rect width="600" height="300" rx="24"/></clipPath>
+</defs>
+<style>
+  .glow{animation:pulse 6s ease-in-out infinite; transform-box:fill-box; transform-origin:center}
+  @keyframes pulse{50%{transform:scale(1.25); opacity:.75}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#cindiapl)">
+  <rect width="600" height="300" fill="url(#bgindiapl)"/>
+  <g filter="url(#blurindiapl)" opacity=".35"><circle class="glow" cx="560" cy="20" r="90" fill="#b08cff"/><circle class="glow" cx="450" cy="300" r="80" fill="#6d83ff" style="animation-delay:-3s"/></g>
+  <rect width="600" height="300" fill="url(#gridindiapl)"/>
+</g>
+<rect x="1" y="1" width="598" height="298" rx="23" fill="none" stroke="url(#bindiapl)" stroke-width="2" opacity=".75"/>
+<g class="in">
+  <rect x="32" y="30" width="56" height="56" rx="16" fill="url(#bindiapl)"/>
+  <text x="60" y="66" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#fff">PD</text>
+  <text x="104" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-.8" fill="#0d1426">India Payments Data</text>
+  <rect x="472" y="40" width="96" height="30" rx="15" fill="none" stroke="url(#bindiapl)" stroke-width="1.5"/>
+  <text x="520" y="60" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#2747d0">OPEN DATA</text>
+  <text x="32" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.5" fill="#55607a">Clean, source-linked CSVs of India's card and</text><text x="32" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.5" fill="#55607a">UPI statistics, with a validator that runs on</text><text x="32" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.5" fill="#55607a">every push.</text>
+  <rect x="32" y="244" width="44" height="30" rx="15" fill="#eef1ff"/><text x="54" y="264" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" fill="#2b3fae">CSV</text><rect x="84" y="244" width="138" height="30" rx="15" fill="#eef1ff"/><text x="153" y="264" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" fill="#2b3fae">GitHub Actions</text><rect x="230" y="244" width="121" height="30" rx="15" fill="#eef1ff"/><text x="291" y="264" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" fill="#2b3fae">Sourced rows</text>
+  <text x="568" y="240" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.5" fill="url(#gindiapl)">100%</text>
+  <text x="568" y="266" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#55607a">rows linked to a source</text>
+</g>
+</svg>

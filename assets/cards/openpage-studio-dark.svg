@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="OpenPage Studio: A free website builder with no paywall: click-to-edit sections, free AI writing help, export anywhere.">
+<defs>
+  <linearGradient id="gopenpad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#8b9fff"/><stop offset=".55" stop-color="#c3a4ff"/><stop offset="1" stop-color="#f5a524"/>
+    <animateTransform attributeName="gradientTransform" type="translate" values="-0.25 0; 0.25 0; -0.25 0" dur="9s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="bopenpad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#8b9fff"/><stop offset=".5" stop-color="#c3a4ff"/><stop offset="1" stop-color="#f5a524"/>
+  </linearGradient>
+  <filter id="bluropenpad" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="46"/></filter>
+  <pattern id="gridopenpad" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern>
+  <linearGradient id="bgopenpad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1629"/><stop offset="1" stop-color="#151d36"/></linearGradient>
+  <clipPath id="copenpad"><rect width="600" height="300" rx="24"/></clipPath>
+</defs>
+<style>
+  .glow{animation:pulse 6s ease-in-out infinite; transform-box:fill-box; transform-origin:center}
+  @keyframes pulse{50%{transform:scale(1.25); opacity:.75}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#copenpad)">
+  <rect width="600" height="300" fill="url(#bgopenpad)"/>
+  <g filter="url(#bluropenpad)" opacity=".55"><circle class="glow" cx="560" cy="20" r="90" fill="#9b5cff"/><circle class="glow" cx="450" cy="300" r="80" fill="#4c63ff" style="animation-delay:-3s"/></g>
+  <rect width="600" height="300" fill="url(#gridopenpad)"/>
+</g>
+<rect x="1" y="1" width="598" height="298" rx="23" fill="none" stroke="url(#bopenpad)" stroke-width="2" opacity=".75"/>
+<g class="in">
+  <rect x="32" y="30" width="56" height="56" rx="16" fill="url(#bopenpad)"/>
+  <text x="60" y="66" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#fff">OP</text>
+  <text x="104" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-.8" fill="#eef2ff">OpenPage Studio</text>
+  <rect x="407" y="40" width="161" height="30" rx="15" fill="none" stroke="url(#bopenpad)" stroke-width="1.5"/>
+  <text x="487" y="60" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#8b9fff">OPEN SOURCE · MIT</text>
+  <text x="32" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.5" fill="#9aa6c4">A free website builder with no paywall:</text><text x="32" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.5" fill="#9aa6c4">click-to-edit sections, free AI writing help,</text><text x="32" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.5" fill="#9aa6c4">export anywhere.</text>
+  <rect x="32" y="244" width="104" height="30" rx="15" fill="#1b2442"/><text x="84" y="264" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" fill="#c9d3ff">JavaScript</text><rect x="144" y="244" width="78" height="30" rx="15" fill="#1b2442"/><text x="183" y="264" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" fill="#c9d3ff">Free AI</text><rect x="230" y="244" width="104" height="30" rx="15" fill="#1b2442"/><text x="282" y="264" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" fill="#c9d3ff">No account</text>
+  <text x="568" y="240" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="54" font-weight="800" letter-spacing="-1.5" fill="url(#gopenpad)">10</text>
+  <text x="568" y="266" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9aa6c4">responsive sections</text>
+</g>
+</svg>
