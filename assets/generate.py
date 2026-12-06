@@ -67,7 +67,7 @@ def banner(mode):
 
 # ───────────────────────────── Stats strip ─────────────────────────────
 STATS = [
-    ("5", "products shipped", "4 open source"),
+    ("4", "products shipped", "3 open source"),
     ("98", "automated tests", "across my products"),
     ("3", "payments projects", "on RBI &amp; NPCI data"),
     ("₹0", "hosting &amp; API bills", "free tiers only"),
@@ -86,7 +86,7 @@ def stats(mode):
 <text x="{x:.1f}" y="54" font-family="{MONO}" font-size="40" fill="{t['ink']}" letter-spacing="-1">{big}</text>
 <text x="{x:.1f}" y="82" font-family="{SANS}" font-size="17" fill="{t['ink']}">{label}</text>
 <text x="{x:.1f}" y="104" font-family="{SANS}" font-size="14" fill="{t['muted']}">{sub}</text>""")
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="5 products shipped, 98 automated tests, 3 payments projects, 0 rupees in hosting and API bills">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="4 products shipped, 98 automated tests, 3 payments projects, 0 rupees in hosting and API bills">
 {''.join(cols)}
 </svg>
 """
@@ -103,8 +103,6 @@ PROJECTS = [
      ["Node.js", "SQLite", "0 deps"], "26", "automated tests", False),
     ("openpage-studio", "OpenPage Studio", "open source · MIT", "A free website builder with no paywall: click-to-edit sections, free AI writing help, export anywhere.",
      ["JavaScript", "Free AI", "No account"], "10", "responsive sections", False),
-    ("gifkeep", "GIF Keep", "open source · GPL-3.0", "Turn X videos into GIFs right in your browser, keep a library and send them from any chat.",
-     ["PWA", "FFmpeg.wasm", "No backend"], "₹0", "for 100,000 users", False),
     ("card-pulse", "Card Pulse", "payments product", "Banks issue cards faster than people use them: cards +7.4%, spend per card −5%. A 90-day activation plan.",
      ["RBI data", "Python", "Discovery plan"], "+7.4%", "cards outstanding, 2026", False),
     ("upi-credit", "UPI × Credit", "payments product", "UPI hit 25.47 bn transactions a month. Where should a premium card issuer meet small-ticket spending?",

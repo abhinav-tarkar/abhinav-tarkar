@@ -62,20 +62,6 @@ Free tools anyone can use, with no paid APIs, no accounts and nothing to pay for
 </tr>
 </table>
 
-<table>
-<tr>
-<td width="48%">
-<h3>GIF Keep</h3>
-<p><b>Turn X videos into GIFs and send them from any chat</b></p>
-<p>Paste a post link, then trim, crop and caption it into a GIF on your own device. Keep a searchable library and send GIFs from the share sheet or a keyboard picker.</p>
-<p><b>No backend at all:</b> costs the same for 1 user or 100,000</p>
-<p><code>JavaScript</code> <code>PWA</code> <code>FFmpeg.wasm</code> <code>GPL-3.0</code></p>
-<p><a href="https://abhinavspambox.github.io/gifkeep/">open the app →</a> · <a href="https://github.com/abhinavspambox/gifkeep">code</a></p>
-</td>
-<td width="52%"><a href="https://abhinavspambox.github.io/gifkeep/"><img src="assets/shots/gifkeep.jpg" alt="GIF Keep home screen: paste an X post link or upload a video to make a GIF" width="100%"></a></td>
-</tr>
-</table>
-
 ### payments product work
 
 Each project starts from public RBI / NPCI data, names the problem, and proposes a product with a north-star metric and guardrails.
