@@ -1,37 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="300" viewBox="0 0 600 300" role="img" aria-label="UPI × Credit: UPI hit 25.47 bn transactions a month. Where should a premium card issuer meet small-ticket spending?">
-<defs>
-  <linearGradient id="gupicred" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0" stop-color="#8b9fff"/><stop offset=".55" stop-color="#c3a4ff"/><stop offset="1" stop-color="#f5a524"/>
-    <animateTransform attributeName="gradientTransform" type="translate" values="-0.25 0; 0.25 0; -0.25 0" dur="9s" repeatCount="indefinite"/>
-  </linearGradient>
-  <linearGradient id="bupicred" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#8b9fff"/><stop offset=".5" stop-color="#c3a4ff"/><stop offset="1" stop-color="#f5a524"/>
-  </linearGradient>
-  <filter id="blurupicred" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="46"/></filter>
-  <pattern id="gridupicred" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".045"/></pattern>
-  <linearGradient id="bgupicred" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f1629"/><stop offset="1" stop-color="#151d36"/></linearGradient>
-  <clipPath id="cupicred"><rect width="600" height="300" rx="24"/></clipPath>
-</defs>
-<style>
-  .glow{animation:pulse 6s ease-in-out infinite; transform-box:fill-box; transform-origin:center}
-  @keyframes pulse{50%{transform:scale(1.25); opacity:.75}}
-  @media (prefers-reduced-motion: reduce){*{animation:none!important}}
-</style>
-<g clip-path="url(#cupicred)">
-  <rect width="600" height="300" fill="url(#bgupicred)"/>
-  <g filter="url(#blurupicred)" opacity=".55"><circle class="glow" cx="560" cy="20" r="90" fill="#9b5cff"/><circle class="glow" cx="450" cy="300" r="80" fill="#4c63ff" style="animation-delay:-3s"/></g>
-  <rect width="600" height="300" fill="url(#gridupicred)"/>
-</g>
-<rect x="1" y="1" width="598" height="298" rx="23" fill="none" stroke="url(#bupicred)" stroke-width="2" opacity=".75"/>
-<g class="in">
-  <rect x="32" y="30" width="56" height="56" rx="16" fill="url(#bupicred)"/>
-  <text x="60" y="66" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#fff">UC</text>
-  <text x="104" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-.8" fill="#eef2ff">UPI × Credit</text>
-  <rect x="415" y="40" width="153" height="30" rx="15" fill="none" stroke="url(#bupicred)" stroke-width="1.5"/>
-  <text x="491" y="60" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="700" fill="#8b9fff">PAYMENTS PRODUCT</text>
-  <text x="32" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.5" fill="#9aa6c4">UPI hit 25.47 bn transactions a month. Where</text><text x="32" y="177" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.5" fill="#9aa6c4">should a premium card issuer meet small-ticket</text><text x="32" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17.5" fill="#9aa6c4">spending?</text>
-  <rect x="32" y="244" width="95" height="30" rx="15" fill="#1b2442"/><text x="80" y="264" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" fill="#c9d3ff">NPCI data</text><rect x="135" y="244" width="87" height="30" rx="15" fill="#1b2442"/><text x="179" y="264" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" fill="#c9d3ff">Strategy</text><rect x="230" y="244" width="138" height="30" rx="15" fill="#1b2442"/><text x="299" y="264" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" font-weight="600" fill="#c9d3ff">Fake-door test</text>
-  <text x="568" y="240" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" letter-spacing="-1.5" fill="url(#gupicred)">25.47bn</text>
-  <text x="568" y="266" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9aa6c4">UPI txns, Oct 2026</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="230" viewBox="0 0 600 230" role="img" aria-label="UPI × Credit: UPI hit 25.47 bn transactions a month. Where should a premium card issuer meet small-ticket spending?">
+
+<rect x=".5" y=".5" width="599" height="229" rx="10" fill="none" stroke="#3d444d"/>
+<text x="28" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="600" letter-spacing="-.6" fill="#f0f6fc">UPI × Credit</text>
+<text x="572" y="47" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9198a1">payments product</text>
+<text x="28" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16.5" fill="#9198a1">UPI hit 25.47 bn transactions a month. Where</text><text x="28" y="123" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16.5" fill="#9198a1">should a premium card issuer meet small-ticket</text><text x="28" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16.5" fill="#9198a1">spending?</text>
+<text x="28" y="202" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" fill="#9198a1">NPCI data · Strategy · Fake-door test</text>
+<text x="572" y="180" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="26" letter-spacing="-1" fill="#f0f6fc">25.47bn</text>
+<text x="572" y="202" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" fill="#9198a1">UPI txns, Oct 2026</text>
 </svg>
