@@ -8,40 +8,161 @@ I processed credit-card loan products at **Axis Bank** and handled **500+ custom
 
 ### featured
 
-<a href="https://abhinavspambox.github.io/expert-copilot-app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/expert-copilot-dark.svg"><img alt="Expert Copilot — lets a $15-an-hour operator audit GST invoices, rental agreements and insurance claims like an expert" src="assets/cards/expert-copilot-light.svg" width="100%"></picture></a>
+<a href="https://abhinavspambox.github.io/expert-copilot-app/"><img src="assets/shots/expert-copilot.jpg" alt="Expert Copilot auditing a GST invoice: intake, PASS/WARNING/FAIL checklist and sign-off panels" width="100%"></a>
+
+**Expert Copilot** — lets a $15-an-hour operator audit paperwork like an expert. Pick a playbook (GST invoice + MSME, rental agreement or insurance claim), paste or upload a document, and every rule comes back **PASS / WARNING / FAIL** with the exact line it relies on. Code checks GSTINs, invoice numbers and IGST vs CGST+SGST exactly; AI only makes judgement calls, and any quote it cites that isn't in the document is flagged. Runs for ₹0 on free AI tiers.
+
+<code>Next.js</code> <code>TypeScript</code> <code>rule engine</code> <code>free AI fallback</code> <code>17 tests</code>
 
 [open expert copilot →](https://abhinavspambox.github.io/expert-copilot-app/) · free, works offline in demo mode
 
 ### shipped products
 
-<p>
-  <a href="https://github.com/abhinavspambox/openflow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/openflow-dark.svg"><img alt="OpenFlow — free voice typing for any app" src="assets/cards/openflow-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/abhinavspambox/munshi-crm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/munshi-crm-dark.svg"><img alt="Munshi CRM — free CRM that turns website signups into sales" src="assets/cards/munshi-crm-light.svg" width="49%"></picture></a>
-</p>
-<p>
-  <a href="https://github.com/abhinavspambox/openpage-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/openpage-studio-dark.svg"><img alt="OpenPage Studio — free website builder with no paywall" src="assets/cards/openpage-studio-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/abhinavspambox/gifkeep"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/gifkeep-dark.svg"><img alt="GIF Keep — turn X videos into GIFs and send them from any chat" src="assets/cards/gifkeep-light.svg" width="49%"></picture></a>
-</p>
+Free tools anyone can use, with no paid APIs, no accounts and nothing to pay for hosting.
 
-[openflow demo](https://abhinavspambox.github.io/projects/openflow/demo.html) · [munshi crm demo video](https://abhinavspambox.github.io/projects/munshi-crm/) · [open openpage studio](https://abhinavspambox.github.io/projects/openpage-studio/app/) · [open gif keep](https://abhinavspambox.github.io/gifkeep/)
+<table>
+<tr>
+<td width="52%"><a href="https://abhinavspambox.github.io/projects/openflow/"><img src="assets/shots/openflow.jpg" alt="OpenFlow rewriting a Gmail draft while its floating pill shows progress" width="100%"></a></td>
+<td width="48%">
+<h3>OpenFlow</h3>
+<p><b>Free voice typing that works in any app</b></p>
+<p>Hold a key, speak, and clean text appears at your cursor. Select text and say "make this formal" to edit it. Runs on self-hosted speech and language models, so there are no API fees.</p>
+<p>Load-tested with <b>200 people speaking at once</b> · 39 automated tests</p>
+<p><code>Python</code> <code>Whisper</code> <code>vLLM</code> <code>MIT</code></p>
+<p><a href="https://abhinavspambox.github.io/projects/openflow/demo.html">try the demo →</a> · <a href="https://github.com/abhinavspambox/openflow">code</a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="48%">
+<h3>Munshi CRM</h3>
+<p><b>A free CRM that turns website signups into sales</b></p>
+<p>One script tag captures every website form as a lead; automatic follow-ups, a pipeline, online quotes and booking pages carry it to a won deal. I designed paid plans, then removed them: the smallest teams need it most.</p>
+<p><b>Zero runtime dependencies</b> · 26 automated tests</p>
+<p><code>Node.js</code> <code>SQLite</code> <code>MIT</code></p>
+<p><a href="https://abhinavspambox.github.io/projects/munshi-crm/">watch the demo →</a> · <a href="https://github.com/abhinavspambox/munshi-crm">code</a></p>
+</td>
+<td width="52%"><a href="https://abhinavspambox.github.io/projects/munshi-crm/"><img src="assets/shots/munshi-crm.jpg" alt="Munshi CRM dashboard with leads, pipeline and tasks" width="100%"></a></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="52%"><a href="https://abhinavspambox.github.io/projects/openpage-studio/"><img src="assets/shots/openpage-studio.jpg" alt="OpenPage Studio editor with a section library, live preview and editing panel" width="100%"></a></td>
+<td width="48%">
+<h3>OpenPage Studio</h3>
+<p><b>A free website builder with no paywall</b></p>
+<p>Click-to-edit sections, one theme for the whole site, free AI writing help and a site check, then export clean files to host anywhere. AI can only change words, never code, so a bad reply can't break a site.</p>
+<p><b>10 ready-made sections</b> · no account, no server</p>
+<p><code>JavaScript</code> <code>free AI</code> <code>MIT</code></p>
+<p><a href="https://abhinavspambox.github.io/projects/openpage-studio/app/">open the builder →</a> · <a href="https://github.com/abhinavspambox/openpage-studio">code</a></p>
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="48%">
+<h3>GIF Keep</h3>
+<p><b>Turn X videos into GIFs and send them from any chat</b></p>
+<p>Paste a post link, then trim, crop and caption it into a GIF on your own device. Keep a searchable library and send GIFs from the share sheet or a keyboard picker.</p>
+<p><b>No backend at all:</b> costs the same for 1 user or 100,000</p>
+<p><code>JavaScript</code> <code>PWA</code> <code>FFmpeg.wasm</code> <code>GPL-3.0</code></p>
+<p><a href="https://abhinavspambox.github.io/gifkeep/">open the app →</a> · <a href="https://github.com/abhinavspambox/gifkeep">code</a></p>
+</td>
+<td width="52%"><a href="https://abhinavspambox.github.io/gifkeep/"><img src="assets/shots/gifkeep.jpg" alt="GIF Keep home screen: paste an X post link or upload a video to make a GIF" width="100%"></a></td>
+</tr>
+</table>
 
 ### payments product work
 
 Each project starts from public RBI / NPCI data, names the problem, and proposes a product with a north-star metric and guardrails.
 
-<p>
-  <a href="https://github.com/abhinavspambox/card-pulse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/card-pulse-dark.svg"><img alt="Card Pulse — banks are issuing cards faster than people use them" src="assets/cards/card-pulse-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/abhinavspambox/upi-credit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/upi-credit-dark.svg"><img alt="UPI × Credit — where card issuers should meet small-ticket spending" src="assets/cards/upi-credit-light.svg" width="49%"></picture></a>
-</p>
-<p>
-  <a href="https://github.com/abhinavspambox/complaint-radar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/complaint-radar-dark.svg"><img alt="Complaint Radar — designing credit-card disputes out of the ombudsman queue" src="assets/cards/complaint-radar-light.svg" width="49%"></picture></a>
-  <a href="https://github.com/abhinavspambox/india-payments-data"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/india-payments-data-dark.svg"><img alt="India Payments Data — clean, source-linked card and UPI statistics" src="assets/cards/india-payments-data-light.svg" width="49%"></picture></a>
-</p>
-<p>
-  <a href="https://github.com/abhinavspambox/sql-workbench"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/sql-workbench-dark.svg"><img alt="SQL Workbench — practise SQL on real Indian payments data" src="assets/cards/sql-workbench-light.svg" width="49%"></picture></a>
-</p>
+<table>
+<tr>
+<td width="52%"><a href="https://abhinavspambox.github.io/projects/card-pulse/"><img src="assets/shots/card-pulse.jpg" alt="Card Pulse dashboard: cards outstanding vs spend per card, 2026" width="100%"></a></td>
+<td width="48%">
+<h3>Card Pulse</h3>
+<p><b>Banks are issuing cards faster than people use them</b></p>
+<p>India added 8.65 million credit cards between January and September 2026, but monthly spend per card slipped from ₹17,145 to ₹16,281. I propose a 90-day activation journey: a first-spend nudge, a category welcome offer and a UPI-linked option for small payments.</p>
+<p><b>+7.4%</b> cards outstanding vs <b>−5%</b> spend per card</p>
+<p><code>RBI data</code> <code>Python</code> <code>discovery plan</code></p>
+<p><a href="https://abhinavspambox.github.io/projects/card-pulse/">open dashboard →</a> · <a href="https://github.com/abhinavspambox/card-pulse">code</a></p>
+</td>
+</tr>
+</table>
 
-[card pulse dashboard](https://abhinavspambox.github.io/projects/card-pulse/) · [upi × credit dashboard](https://abhinavspambox.github.io/projects/upi-credit/) · [dispute tracker prototype](https://abhinavspambox.github.io/projects/complaint-radar/prototype.html) · case studies: [cred](https://abhinavspambox.github.io/case-studies/cred.html), [american express in india](https://abhinavspambox.github.io/case-studies/amex-india.html)
+<table>
+<tr>
+<td width="48%">
+<h3>UPI × Credit</h3>
+<p><b>Where card issuers should meet small-ticket spending</b></p>
+<p>UPI hit a record 25.47 billion transactions in October 2026 while its average ticket fell to about ₹1,238. I propose a "credit on QR" RuPay companion card for a premium issuer, with rewards tuned for sub-₹2,000 spends and a fake-door test of the riskiest belief.</p>
+<p>UPI moves <b>~14×</b> the value of all credit-card spending each month</p>
+<p><code>NPCI data</code> <code>strategy</code> <code>fake-door test</code></p>
+<p><a href="https://abhinavspambox.github.io/projects/upi-credit/">open dashboard →</a> · <a href="https://github.com/abhinavspambox/upi-credit">code</a></p>
+</td>
+<td width="52%"><a href="https://abhinavspambox.github.io/projects/upi-credit/"><img src="assets/shots/upi-credit.jpg" alt="UPI × Credit dashboard: monthly UPI transactions and average ticket size" width="100%"></a></td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="52%"><a href="https://abhinavspambox.github.io/projects/complaint-radar/prototype.html"><img src="assets/shots/complaint-radar.jpg" alt="Complaint Radar clickable dispute-tracker prototype with a usability test plan" width="100%"></a></td>
+<td width="48%">
+<h3>Complaint Radar</h3>
+<p><b>Designing credit-card disputes out of the ombudsman queue</b></p>
+<p>Credit cards became the second-largest complaint category at the RBI Ombudsman in FY25, up 20% in a year. I built a clickable in-app dispute tracker with stage-by-stage status, SLA countdowns and automatic refunds of credit balances, plus a 5-task usability test.</p>
+<p><b>50,811</b> credit-card complaints in FY25 (<b>+20%</b>)</p>
+<p><code>prototype</code> <code>usability test</code> <code>RBI report</code></p>
+<p><a href="https://abhinavspambox.github.io/projects/complaint-radar/prototype.html">try the prototype →</a> · <a href="https://github.com/abhinavspambox/complaint-radar">code</a></p>
+</td>
+</tr>
+</table>
+
+### case studies
+
+How I break down a business: what happened, what the numbers say, and what I'd do.
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://abhinavspambox.github.io/case-studies/cred.html"><img src="assets/shots/cred.jpg" alt="CRED case study page" width="100%"></a>
+<h3>CRED</h3>
+<p><b>Can a rewards app for good borrowers become a profitable lender?</b></p>
+<p>FY25 operating revenue of ₹2,735 crore, up 16%, with operating loss cut 51% to ₹298 crore. My take: lending pays the bills, so protect trust in credit decisions above new lifestyle features.</p>
+<p><a href="https://abhinavspambox.github.io/case-studies/cred.html">read the case study →</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://abhinavspambox.github.io/case-studies/amex-india.html"><img src="assets/shots/amex-india.jpg" alt="American Express in India case study page" width="100%"></a>
+<h3>American Express in India</h3>
+<p><b>Winning premium customers in a UPI-first market</b></p>
+<p>Global networks still can't route credit cards over UPI, where most everyday payments now happen. My take: compete on service and travel value at the top, and partner for the QR moment instead of fighting it.</p>
+<p><a href="https://abhinavspambox.github.io/case-studies/amex-india.html">read the case study →</a></p>
+</td>
+</tr>
+</table>
+
+### data & sql
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://abhinavspambox.github.io/sql/"><img src="assets/shots/sql-workbench.jpg" alt="SQL Workbench page with queries and results" width="100%"></a>
+<h3>SQL Workbench</h3>
+<p>All project datasets in SQLite, with the queries that reproduce every number on my portfolio, worked examples and 8 exercises on joins, CTEs and window functions.</p>
+<p><a href="https://abhinavspambox.github.io/sql/">open the workbench →</a> · <a href="https://github.com/abhinavspambox/sql-workbench">code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/abhinavspambox/india-payments-data"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/india-payments-data-dark.svg"><img alt="India Payments Data: clean, source-linked card and UPI statistics" src="assets/cards/india-payments-data-light.svg" width="100%"></picture></a>
+<h3>India Payments Data</h3>
+<p>Clean CSVs of India's card and UPI statistics where every row links to its official source, checked by a validator that runs on every push.</p>
+<p><a href="https://github.com/abhinavspambox/india-payments-data">open the dataset →</a></p>
+</td>
+</tr>
+</table>
 
 ### how i work
 
@@ -53,13 +174,13 @@ public RBI / NPCI data · interviews and tests · clickable or working · north 
 
 | | |
 |---|---|
-| **product** | problem framing · user journeys · PRDs & user stories · RICE prioritisation · discovery interviews · usability testing |
-| **domain** | credit-card lifecycle · Loan-on-Product (EMI) · SLAs & escalations · RBI compliance basics · UPI · GST invoicing |
-| **data** | SQL · Python (pandas) · advanced Excel & MIS · KPI & funnel metrics |
-| **build** | Python · JavaScript · TypeScript · Next.js · Node.js · SQLite · GitHub Pages · Cloudflare · Figma |
+| **product** | problem framing · user research · PRDs & user stories · RICE prioritisation · prototyping |
+| **payments** | credit-card lifecycle · UPI · RBI compliance basics · GST invoicing |
+| **data** | SQL · Python · Excel & MIS |
+| **build** | JavaScript · TypeScript · Next.js · Node.js · SQLite |
 
 ### let's talk
 
 Hiring for **payments, cards or banking product**? I'm open to **Product Analyst, APM and Product Operations** roles in Noida, Mumbai, Bengaluru or Gurugram, and can start immediately. Reach me through the [contact section of my portfolio](https://abhinavspambox.github.io/#contact) or on [LinkedIn](https://www.linkedin.com/in/abhinavtarkar/).
 
-<sub>Figures in my projects come from public RBI and NPCI releases as reported in the press; every row links to its source. Product proposals are my own and do not reflect any employer's plans. Graphics on this page are generated by <code>assets/generate.py</code>.</sub>
+<sub>Figures in my projects come from public RBI and NPCI releases as reported in the press; every row links to its source. Product proposals are my own and do not reflect any employer's plans. Graphics are generated by <code>assets/generate.py</code>; screenshots are framed by <code>assets/frame_shots.py</code>.</sub>
