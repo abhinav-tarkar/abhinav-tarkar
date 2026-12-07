@@ -29,6 +29,10 @@ Ex-**Axis Bank** credit-card operations: about 50 calls a day on EMI (Loan-on-Pr
 </tr>
 </table>
 
+### now building
+
+**[Buy Me a Tofu](https://github.com/abhinav-tarkar/buy-me-a-tofu)** · open source, not deployed yet — India-first creator support with no platform fee. Supporters pay by UPI, card or netbanking without an account, money goes straight to the creator's own Razorpay account or UPI ID, and the site speaks 18 languages, 10 of them Indian.
+
 ### also built
 
 [UPI × Credit](https://abhinav-tarkar.github.io/projects/upi-credit/) · [India Payments Data](https://github.com/abhinav-tarkar/india-payments-data) · [SQL Workbench](https://abhinav-tarkar.github.io/sql/) · [OpenFlow](https://github.com/abhinav-tarkar/openflow) (voice typing) · [Munshi CRM](https://github.com/abhinav-tarkar/munshi-crm) · [OpenPage Studio](https://github.com/abhinav-tarkar/openpage-studio) (website builder) · case studies on [CRED](https://abhinav-tarkar.github.io/case-studies/cred.html) and [Amex India](https://abhinav-tarkar.github.io/case-studies/amex-india.html)
