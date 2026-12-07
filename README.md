@@ -35,4 +35,4 @@ Ex-**Axis Bank** credit-card operations: about 50 calls a day on EMI (Loan-on-Pr
 
 ### let's talk
 
-Open to **APM, Product Analyst and Product Ops** roles in payments and cards · Delhi NCR, open to Mumbai or Bengaluru · [contact](https://abhinav-tarkar.github.io/#contact) · [LinkedIn](https://www.linkedin.com/in/abhinavtarkar/)
+Open to **APM, Product Analyst and Product Ops** roles in payments and cards · Delhi NCR, open to Mumbai, Bengaluru or remote · [contact](https://abhinav-tarkar.github.io/#contact) · [LinkedIn](https://www.linkedin.com/in/abhinavtarkar/)
