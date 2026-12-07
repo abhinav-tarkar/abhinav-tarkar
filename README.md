@@ -114,6 +114,19 @@ How I break down a business: what happened, what the numbers say, and what I'd d
 
 <table>
 <tr>
+<td width="48%">
+<h3>Credit Line on UPI</h3>
+<p><b>Why it stalled, and what a bank should build instead</b></p>
+<p>Three years after launch, credit lines carry only about 1–2% of credit on UPI; RuPay credit cards carry the rest. I recommend an EMI-first line for a bank's own salaried customers without a card, and write two PRDs: activation and first use, and EMI conversion with auto-repayment.</p>
+<p><code>case study</code> <code>2 PRDs</code> <code>RBI · NPCI</code></p>
+<p><a href="https://abhinavspambox.github.io/case-studies/credit-line-upi.html">read the case study →</a></p>
+</td>
+<td width="52%"><a href="https://abhinavspambox.github.io/case-studies/credit-line-upi.html"><img src="assets/shots/credit-line-upi.jpg" alt="Credit Line on UPI case study page" width="100%"></a></td>
+</tr>
+</table>
+
+<table>
+<tr>
 <td width="50%" valign="top">
 <a href="https://abhinavspambox.github.io/case-studies/cred.html"><img src="assets/shots/cred.jpg" alt="CRED case study page" width="100%"></a>
 <h3>CRED</h3>
