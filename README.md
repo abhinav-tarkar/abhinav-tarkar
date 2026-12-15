@@ -52,6 +52,7 @@ A tracker that shows card customers exactly where their complaint is, like a par
 | [Munshi CRM](https://github.com/abhinav-tarkar/munshi-crm) | A free tool for small businesses to track leads and sales | Open source |
 | [OpenFlow](https://github.com/abhinav-tarkar/openflow) | Free voice typing that works in any app | Open source |
 | [OpenPage Studio](https://abhinav-tarkar.github.io/projects/openpage-studio/app/) | A free website builder with no sign-up | Live |
+| [DataPath](https://abhinav-tarkar.github.io/datapath/) | A free animated course that teaches beginners data analysis | Live |
 | [India Payments Data](https://github.com/abhinav-tarkar/india-payments-data) | India's card and UPI numbers in clean spreadsheets | Dataset |
 | [SQL Workbench](https://abhinav-tarkar.github.io/sql/) | Practise SQL on real payments data | Practice set |
 | [CRED](https://abhinav-tarkar.github.io/case-studies/cred.html) · [Amex India](https://abhinav-tarkar.github.io/case-studies/amex-india.html) | How two card businesses make money, and what I'd build next | Case studies |
