@@ -30,7 +30,7 @@ A free, open-source payment gateway that shows how online payments work, from ch
 <td width="50%" valign="top">
 <a href="https://abhinav-tarkar.github.io/projects/card-pulse/"><img src="assets/shots/card-pulse.jpg" alt="Card Pulse dashboard" width="100%"></a>
 <h3>Card Pulse</h3>
-India's credit cards grew 7.4%, but each card is used for 5% less spending. Why, and a 90-day plan to fix it.<br><br>
+From January to September 2026, India's credit cards grew 7.4% but spend per card fell 5%, before a festive rebound in October. A 90-day plan to turn new cards into a habit.<br><br>
 <img alt="Data study" src="https://img.shields.io/badge/data_study-2747d0?style=flat-square"> <a href="https://abhinav-tarkar.github.io/projects/card-pulse/">See the study →</a>
 </td>
 <td width="50%" valign="top">
