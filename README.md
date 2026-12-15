@@ -1,75 +1,51 @@
-<a href="https://abhinav-tarkar.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img alt="Abhinav Tarkar. I find what's broken in how India pays, and build simple products to fix it. Open to APM, Product Analyst and Product Ops roles." src="assets/banner-light.svg" width="100%"></picture></a>
+<a href="https://abhinav-tarkar.github.io/"><img alt="Abhinav Tarkar. I've worked the back office of a credit card. Now I design the front. For APM, Product Analyst and Product Ops roles in payments and banking." src="assets/banner.svg" width="100%"></a>
 
 <p align="center">
-  <a href="https://abhinav-tarkar.github.io/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-2747d0?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/abhinavtarkar/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://abhinav-tarkar.github.io/cv/Abhinav-Tarkar-CV.pdf"><img alt="Download CV" src="https://img.shields.io/badge/CV-6d28d9?style=for-the-badge&logo=readdotcv&logoColor=white"></a>
-  <a href="https://abhinav-tarkar.github.io/#contact"><img alt="Contact" src="https://img.shields.io/badge/Say_hi-c26a00?style=for-the-badge&logo=maildotru&logoColor=white"></a>
+  <a href="https://abhinav-tarkar.github.io/"><img alt="Portfolio" src="assets/btn-portfolio.svg" height="42"></a>
+  <a href="https://abhinav-tarkar.github.io/cv/Abhinav-Tarkar-CV.pdf"><img alt="Download CV" src="assets/btn-cv.svg" height="42"></a>
+  <a href="https://www.linkedin.com/in/abhinavtarkar/"><img alt="LinkedIn" src="assets/btn-linkedin.svg" height="42"></a>
+  <a href="https://abhinav-tarkar.github.io/#contact"><img alt="Say hello" src="assets/btn-contact.svg" height="42"></a>
 </p>
 
-**In short:** I handled credit-card EMI requests at **Axis Bank**, and worked in customer care before that. Now I turn the problems I saw there into payments products, and build the first version myself.
+I took about 50 credit-card EMI calls a day at **Axis Bank**, and worked in customer care before that. Now I turn the problems I saw there into payments products, and build the first version myself.
 
-## ⭐ Featured
+## Four to start with
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://abhinav-tarkar.github.io/expert-copilot-app/"><img src="assets/shots/expert-copilot.jpg" alt="Expert Copilot checking a GST invoice" width="100%"></a>
-<h3>Expert Copilot</h3>
-Helps a junior accountant check GST invoices like an expert would.<br><br>
-<img alt="Live" src="https://img.shields.io/badge/●_live-1a7f37?style=flat-square"> <a href="https://abhinav-tarkar.github.io/expert-copilot-app/">Open the app →</a>
+<a href="https://abhinav-tarkar.github.io/projects/card-pulse/"><img alt="Card Pulse: piles of cards showing spend per credit card each month of 2026" src="assets/card-pulse.svg" width="100%"></a>
+<b><a href="https://abhinav-tarkar.github.io/projects/card-pulse/">Card Pulse</a></b> (data study)<br>
+Why new cards go unused, and a plan for their first 90 days.
 </td>
 <td width="50%" valign="top">
-<a href="https://abhinav-tarkar.github.io/projects/openpay/"><img src="assets/shots/openpay.jpg" alt="OpenPay merchant dashboard" width="100%"></a>
-<h3>OpenPay</h3>
-A free, open-source payment gateway that shows how online payments work, from checkout to payout.<br><br>
-<img alt="Early stage" src="https://img.shields.io/badge/◐_early_stage-9a6700?style=flat-square"> <a href="https://github.com/abhinav-tarkar/openpay">See the code →</a>
+<a href="https://abhinav-tarkar.github.io/projects/complaint-radar/prototype.html"><img alt="Complaint Radar: a card dispute drawn as a snakes and ladders board" src="assets/complaint-radar.svg" width="100%"></a>
+<b><a href="https://abhinav-tarkar.github.io/projects/complaint-radar/prototype.html">Complaint Radar</a></b> (prototype)<br>
+A tracker that shows customers where their dispute is, like a parcel.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://abhinav-tarkar.github.io/projects/card-pulse/"><img src="assets/shots/card-pulse.jpg" alt="Card Pulse dashboard" width="100%"></a>
-<h3>Card Pulse</h3>
-From January to September 2026, India's credit cards grew 7.4% but spend per card fell 5%, before a festive rebound in October. A 90-day plan to turn new cards into a habit.<br><br>
-<img alt="Data study" src="https://img.shields.io/badge/data_study-2747d0?style=flat-square"> <a href="https://abhinav-tarkar.github.io/projects/card-pulse/">See the study →</a>
+<a href="https://abhinav-tarkar.github.io/case-studies/credit-line-upi.html"><img alt="Credit Line on UPI: a QR stand where 2% of the squares are orange" src="assets/credit-line-upi.svg" width="100%"></a>
+<b><a href="https://abhinav-tarkar.github.io/case-studies/credit-line-upi.html">Credit Line on UPI</a></b> (case study and two PRDs)<br>
+Why it stalled, and what a bank should build instead. The QR code works.
 </td>
 <td width="50%" valign="top">
-<a href="https://abhinav-tarkar.github.io/projects/complaint-radar/prototype.html"><img src="assets/shots/complaint-radar.jpg" alt="Complaint Radar dispute tracker" width="100%"></a>
-<h3>Complaint Radar</h3>
-A tracker that shows card customers exactly where their complaint is, like a parcel tracker.<br><br>
-<img alt="Prototype" src="https://img.shields.io/badge/prototype-6d28d9?style=flat-square"> <a href="https://abhinav-tarkar.github.io/projects/complaint-radar/prototype.html">Try it →</a>
+<a href="https://abhinav-tarkar.github.io/expert-copilot-app/"><img alt="Expert Copilot: a sample GST invoice being stamped pass, fail or check" src="assets/expert-copilot.svg" width="100%"></a>
+<b><a href="https://abhinav-tarkar.github.io/expert-copilot-app/">Expert Copilot</a></b> (live app)<br>
+Helps a junior accountant check GST invoices like an expert would.
 </td>
 </tr>
 </table>
 
-## 🧩 More projects
+## What else is in my wallet
 
-| Project | What it does | Type |
-|---|---|---|
-| [Credit Line on UPI](https://abhinav-tarkar.github.io/case-studies/credit-line-upi.html) | How a bank could offer small loans you pay by UPI, with two product plans | Case study |
-| [UPI × Credit](https://abhinav-tarkar.github.io/projects/upi-credit/) | Letting credit cards earn rewards on everyday UPI QR payments | Data study |
-| [Buy Me a Tofu](https://github.com/abhinav-tarkar/buy-me-a-tofu) | Lets fans support creators by UPI, with no platform fee | Building |
-| [Munshi CRM](https://github.com/abhinav-tarkar/munshi-crm) | A free tool for small businesses to track leads and sales | Open source |
-| [OpenFlow](https://github.com/abhinav-tarkar/openflow) | Free voice typing that works in any app | Open source |
-| [OpenPage Studio](https://abhinav-tarkar.github.io/projects/openpage-studio/app/) | A free website builder with no sign-up | Live |
-| [DataPath](https://abhinav-tarkar.github.io/datapath/) | A free animated course that teaches beginners data analysis | Live |
-| [India Payments Data](https://github.com/abhinav-tarkar/india-payments-data) | India's card and UPI numbers in clean spreadsheets | Dataset |
-| [SQL Workbench](https://abhinav-tarkar.github.io/sql/) | Practise SQL on real payments data | Practice set |
-| [CRED](https://abhinav-tarkar.github.io/case-studies/cred.html) · [Amex India](https://abhinav-tarkar.github.io/case-studies/amex-india.html) | How two card businesses make money, and what I'd build next | Case studies |
+| Use it today | Take the code | Still building | More studies |
+|---|---|---|---|
+| [OpenPage Studio](https://abhinav-tarkar.github.io/projects/openpage-studio/app/)<br>A website builder, no sign-up | [Munshi CRM](https://github.com/abhinav-tarkar/munshi-crm)<br>Turns website signups into sales | [OpenPay](https://github.com/abhinav-tarkar/openpay)<br>A payment gateway, pretend banks | [UPI × Credit](https://abhinav-tarkar.github.io/projects/upi-credit/)<br>Card rewards on everyday QR |
+| [DataPath](https://abhinav-tarkar.github.io/datapath/)<br>An animated data analyst course | [OpenFlow](https://github.com/abhinav-tarkar/openflow)<br>Voice typing in any app | [Buy Me a Tofu](https://github.com/abhinav-tarkar/buy-me-a-tofu)<br>Support creators by UPI, no fee | [CRED](https://abhinav-tarkar.github.io/case-studies/cred.html)<br>Can a rewards app lend? |
+| [SQL Workbench](https://abhinav-tarkar.github.io/sql/)<br>SQL practice on payments data | [India Payments Data](https://github.com/abhinav-tarkar/india-payments-data)<br>Card and UPI figures, with sources | | [Amex India](https://abhinav-tarkar.github.io/case-studies/amex-india.html)<br>Premium cards in a UPI-first market |
 
-## 🛠️ What I work with
+**What I work with:** user research, PRDs, RICE, metrics and funnels, SQL, advanced Excel, dashboards, cards and EMI, UPI, GST.
 
-<p>
-<img alt="Product thinking" src="https://img.shields.io/badge/Product_thinking-1f2328?style=flat-square">
-<img alt="User research" src="https://img.shields.io/badge/User_research-1f2328?style=flat-square">
-<img alt="PRDs" src="https://img.shields.io/badge/PRDs-1f2328?style=flat-square">
-<img alt="SQL" src="https://img.shields.io/badge/SQL-1f2328?style=flat-square&logo=sqlite&logoColor=white">
-<img alt="Excel" src="https://img.shields.io/badge/Excel-1f2328?style=flat-square&logo=googlesheets&logoColor=white">
-<img alt="Python" src="https://img.shields.io/badge/Python-1f2328?style=flat-square&logo=python&logoColor=white">
-<img alt="Payments and UPI" src="https://img.shields.io/badge/Payments_&_UPI-1f2328?style=flat-square">
-<img alt="AI tools" src="https://img.shields.io/badge/AI_tools-1f2328?style=flat-square">
-</p>
-
-## 👋 Let's talk
-
-Open to **Associate Product Manager**, **Product Analyst** and **Product Ops** roles in payments and banking · Delhi NCR, Mumbai, Bengaluru or remote · [Get in touch](https://abhinav-tarkar.github.io/#contact)
+<a href="https://abhinav-tarkar.github.io/#contact"><img alt="A cheque from the Bank of Good Hires: pay one payments or cards product team, one Associate Product Manager, Product Analyst or Product Ops hire. Delhi NCR, Mumbai, Bengaluru or remote. Say hello." src="assets/cheque.svg" width="100%"></a>
