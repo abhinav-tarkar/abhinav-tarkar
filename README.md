@@ -21,14 +21,14 @@ Why new cards go unused, and a plan for their first 90 days.
 <td width="50%" valign="top">
 <a href="https://abhinav-tarkar.github.io/projects/complaint-radar/prototype.html"><img alt="Complaint Radar: a card dispute drawn as a snakes and ladders board" src="assets/complaint-radar.svg" width="100%"></a>
 <b><a href="https://abhinav-tarkar.github.io/projects/complaint-radar/prototype.html">Complaint Radar</a></b> (prototype)<br>
-A tracker that shows customers where their dispute is, like a parcel.
+A tracker that shows customers where their dispute is, like a parcel, and a queue for the team that resolves it.
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://abhinav-tarkar.github.io/case-studies/credit-line-upi.html"><img alt="Credit Line on UPI: a QR stand where 2% of the squares are orange" src="assets/credit-line-upi.svg" width="100%"></a>
 <b><a href="https://abhinav-tarkar.github.io/case-studies/credit-line-upi.html">Credit Line on UPI</a></b> (case study and two PRDs)<br>
-Why it stalled, and what a bank should build instead. The QR code works.
+Why it stalled, what a bank should build instead, wireframes and a pilot P&L. The QR code works.
 </td>
 <td width="50%" valign="top">
 <a href="https://abhinav-tarkar.github.io/expert-copilot-app/"><img alt="Expert Copilot: a sample GST invoice being stamped pass, fail or check" src="assets/expert-copilot.svg" width="100%"></a>
@@ -45,7 +45,8 @@ Helps a junior accountant check GST invoices like an expert would.
 | [OpenPage Studio](https://abhinav-tarkar.github.io/projects/openpage-studio/app/)<br>A website builder, no sign-up | [Munshi CRM](https://github.com/abhinav-tarkar/munshi-crm)<br>Turns website signups into sales | [OpenPay](https://github.com/abhinav-tarkar/openpay)<br>A payment gateway, pretend banks | [UPI × Credit](https://abhinav-tarkar.github.io/projects/upi-credit/)<br>Card rewards on everyday QR |
 | [DataPath](https://abhinav-tarkar.github.io/datapath/)<br>An animated data analyst course | [OpenFlow](https://github.com/abhinav-tarkar/openflow)<br>Voice typing in any app | [Buy Me a Tofu](https://github.com/abhinav-tarkar/buy-me-a-tofu)<br>Support creators by UPI, no fee | [CRED](https://abhinav-tarkar.github.io/case-studies/cred.html)<br>Can a rewards app lend? |
 | [SQL Workbench](https://abhinav-tarkar.github.io/sql/)<br>SQL practice on payments data | [India Payments Data](https://github.com/abhinav-tarkar/india-payments-data)<br>Card and UPI figures, with sources | | [Amex India](https://abhinav-tarkar.github.io/case-studies/amex-india.html)<br>Premium cards in a UPI-first market |
+| | | | [Activation Lab](https://abhinav-tarkar.github.io/projects/activation-lab/)<br>Did the nudge work? An A/B test |
 
-**What I work with:** user research, PRDs, RICE, metrics and funnels, SQL, advanced Excel, dashboards, cards and EMI, UPI, GST.
+**What I work with:** user research, PRDs, RICE, metrics and funnels, A/B tests, SQL, advanced Excel, dashboards, cards and EMI, UPI, GST.
 
 <a href="https://abhinav-tarkar.github.io/#contact"><img alt="A cheque from the Bank of Good Hires: pay one payments or cards product team, one Associate Product Manager, Product Analyst or Product Ops hire. Delhi NCR, Mumbai, Bengaluru or remote. Say hello." src="assets/cheque.svg" width="100%"></a>
