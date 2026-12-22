@@ -21,12 +21,14 @@ TOTAL: one product person                    DUE NOW
 
 **Things I've built to scratch a payments itch**
 
-- **[Card Pulse](https://abhinav-tarkar.github.io/projects/card-pulse/)** · Banks added 8.65 million credit cards in 2026, and people spent 5% less on each. I sized the gap bank by bank and designed a card's first 90 days so it actually gets used.
+- **[Card Pulse](https://abhinav-tarkar.github.io/projects/card-pulse/)** · From January to September 2026, banks added 8.65 million credit cards and people spent 5% less on each. October's festive sales lifted spending again. I sized the gap bank by bank and designed a card's first 90 days so it actually gets used.
 - **[Complaint Radar](https://abhinav-tarkar.github.io/projects/complaint-radar/)** · Disputing a card charge is snakes and ladders: no update, so you call and explain it all again. A parcel-style dispute tracker, plus a queue that warns the ops team before a date slips.
 - **[Credit Line on UPI](https://abhinav-tarkar.github.io/case-studies/credit-line-upi.html)** · Three years in, it's 1–2% of credit on UPI. Why it stalled, what a bank should build instead, and a pilot P&L you can poke at.
 - **[Activation Lab](https://abhinav-tarkar.github.io/projects/activation-lab/)** · Does a first-spend nudge work? +5.8 points of first-month card use, and an A/B test that checks it wasn't luck (synthetic data, and it says so).
 
 Shorter reads: [UPI × Credit](https://abhinav-tarkar.github.io/projects/upi-credit/) · [CRED](https://abhinav-tarkar.github.io/case-studies/cred.html) · [Amex India](https://abhinav-tarkar.github.io/case-studies/amex-india.html)
+
+Software I've built: [OpenPay](https://abhinav-tarkar.github.io/products/openpay/), a payment gateway on simulated banks (in development) · [Expert Copilot](https://abhinav-tarkar.github.io/products/expert-copilot/), a step-by-step GST invoice checker · [Munshi CRM](https://abhinav-tarkar.github.io/products/munshi-crm/), a free sales CRM
 
 **How I work** · I ask "why?" until the data answers · I write the PRD before the pitch deck · I read support tickets like user research
 
