@@ -1,6 +1,6 @@
 name: Profile sync
 
-# Free: public repository, one standard Linux runner, about a minute a week.
+# Free: public repository, one standard Linux runner, about two minutes a week.
 # It reruns the analysis scripts, redraws the SVGs in assets/ledger and commits only if they changed.
 on:
   schedule:
@@ -8,13 +8,16 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["scripts/**", ".github/workflows/profile-sync.yml"]
+    paths: ["scripts/**", "projects.json", ".github/workflows/profile-sync.yml"]
+
+  pull_request:
+    paths: ["scripts/**", "projects.json", ".github/workflows/profile-sync.yml"] # a trial run: nothing is committed
 
 permissions:
   contents: write # to commit the redrawn SVGs to this repository only
 
 concurrency:
-  group: profile-sync
+  group: profile-sync-${{ github.ref }}
   cancel-in-progress: true
 
 env:
@@ -24,18 +27,20 @@ env:
 jobs:
   sync:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v7
         with: { fetch-depth: 0 }
       - uses: actions/setup-python@v7
         with: { python-version: "3.13" }
+      - uses: actions/setup-node@v7
+        with: { node-version: 22 }
       - name: Clone the public repositories
         run: |
           mkdir -p "$RUNNER_TEMP/repos" && cd "$RUNNER_TEMP/repos"
-          for r in card-pulse complaint-radar upi-credit india-payments-data sql-workbench; do git clone -q --depth 1 "https://github.com/abhinav-tarkar/$r"; done
+          for r in card-pulse complaint-radar upi-credit india-payments-data sql-workbench pocket-bench munshi-crm openpage-studio; do git clone -q --depth 1 "https://github.com/abhinav-tarkar/$r"; done
           git clone -q --depth 1 --filter=blob:none --sparse https://github.com/abhinav-tarkar/abhinav-tarkar.github.io
-          git -C abhinav-tarkar.github.io sparse-checkout set projects/activation-lab
+          git -C abhinav-tarkar.github.io sparse-checkout set projects/activation-lab projects/gst-credit-desk
       - name: Rerun the scripts and redraw
         env: { GITHUB_TOKEN: "${{ github.token }}" }
         run: python scripts/build_profile.py --repos "$RUNNER_TEMP/repos"
@@ -47,8 +52,9 @@ jobs:
           "$RUNNER_TEMP/gitleaks" git . --redact --no-banner
           "$RUNNER_TEMP/gitleaks" dir . --redact --no-banner
       - name: Commit if anything changed
+        if: github.event_name != 'pull_request'
         run: |
-          git add assets/ledger
+          git add assets/ledger PORTFOLIO.md
           git diff --cached --quiet && { echo "Nothing changed"; exit 0; }
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Update ledger"
           git push

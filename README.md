@@ -31,13 +31,14 @@ Noida / Delhi NCR, hybrid or remote · can join immediately
 |:--|:--|:--|
 | [munshi-crm](https://github.com/abhinav-tarkar/munshi-crm) `released` | Turns website signups into leads | Node.js, SQLite, no npm packages. Self-hosted |
 | [expert-copilot](https://github.com/abhinav-tarkar/expert-copilot-app) `live` | Checks GST invoices, rent agreements and insurance claims | Next.js, TypeScript. [Open it](https://abhinav-tarkar.github.io/expert-copilot-app/) |
+| [pocket-bench](https://github.com/abhinav-tarkar/pocket-bench) `live` | 219 tools for PDFs, photos, money and study, on the person's own device | JavaScript, works offline. Android build not released yet. [Open it](https://abhinav-tarkar.github.io/pocket-bench/) |
 | [datapath](https://github.com/abhinav-tarkar/abhinav-tarkar.github.io/tree/main/datapath) `live` | Teaches data analysis in the browser | JavaScript, SQLite and Python in the page. [Open it](https://abhinav-tarkar.github.io/datapath/) |
 
 ### <picture><source media="(max-width: 640px)" srcset="assets/ledger/rule-3-m.svg"><img src="assets/ledger/rule-3.svg" alt="03 Reproducible labs" width="100%"></picture>
 
 <picture><source media="(max-width: 640px)" srcset="assets/ledger/status-m.svg"><img src="assets/ledger/status.svg" alt="Weekly check: scripts rerun, data freshness and repository checks. Open the full check below for each result." width="100%"></picture>
 
-Every Monday a free GitHub Action reruns my analysis scripts and redraws this. A failure would show here too.
+Every Monday a free GitHub Action reruns my analysis scripts and four test suites, rebuilds Pocket Bench, and redraws this. A failure would show here too.
 
 <details>
 <summary><b>Open the full check</b></summary>
@@ -46,6 +47,8 @@ Every Monday a free GitHub Action reruns my analysis scripts and redraws this. A
 <picture><source media="(max-width: 640px)" srcset="assets/ledger/telemetry-m.svg"><img src="assets/ledger/telemetry.svg" alt="Each script, dataset and repository with its latest result." width="100%"></picture>
 
 </details>
+
+**What this does and doesn't prove.** A pass means the scripts ran, the tests passed and no committed file changed. It does not mean real users, payments or companies have tested it. [PORTFOLIO.md](PORTFOLIO.md) lists the limits of each project in one printable table, and [proof.json](assets/ledger/proof.json) has the same facts as data.
 
 **Experimental rails:** [openpay](https://github.com/abhinav-tarkar/openpay) `prototype` payment gateway on simulated banks · [buy-me-a-tofu](https://github.com/abhinav-tarkar/buy-me-a-tofu) `not launched` UPI support for creators · [openflow](https://github.com/abhinav-tarkar/openflow) `experiment` self-hosted voice typing
 

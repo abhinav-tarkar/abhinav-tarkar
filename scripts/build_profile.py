@@ -1,8 +1,9 @@
 """Redraws the pictures in this profile's README from the public repositories.
 
-It reruns every analysis script, reads how fresh each dataset is, asks GitHub for the latest check on each
-repository, and writes the SVG files in assets/ledger/. A failed script or check is shown as failed.
-Python standard library only. Usage: python scripts/build_profile.py --repos DIR   (DIR holds the clones)
+It reruns every analysis script and the test suites that need no installation, reads how fresh each dataset is, asks
+GitHub for the latest check on each repository, and writes the SVG files in assets/ledger/, plus proof.json and
+PORTFOLIO.md for people who want the facts without the pictures. A failed script or check is shown as failed.
+Needs Python 3 and Node 22. No packages. Usage: python scripts/build_profile.py --repos DIR   (DIR holds the clones)
 """
 import argparse, csv, datetime as dt, json, os, pathlib, re, subprocess, sys, urllib.request
 from html import escape
@@ -12,28 +13,44 @@ OUT = pathlib.Path(__file__).resolve().parent.parent / "assets" / "ledger"
 SITE = f"{OWNER}.github.io"
 LAB = f"{SITE}/projects/activation-lab"
 
-SCRIPTS = [  # (label, folder, command)
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+PY = sys.executable
+
+SCRIPTS = [  # (label, folder, script), or a list of full commands instead of the script
     ("card-pulse / validate", "card-pulse", "validate.py"), ("card-pulse / analysis", "card-pulse", "analysis.py"),
     ("complaint-radar / validate", "complaint-radar", "validate.py"), ("complaint-radar / analysis", "complaint-radar", "analysis.py"),
     ("upi-credit / analysis", "upi-credit", "analysis.py"), ("payments-data / validate", "india-payments-data", "scripts/validate.py"),
     ("sql-workbench / run", "sql-workbench", "run.py"), ("activation-lab / generate", LAB, "generate.py"), ("activation-lab / analysis", LAB, "analysis.py"),
+    # Builds the website twice, compares the results, and checks headers, library fingerprints and app permissions.
+    ("pocket-bench / rebuild", "pocket-bench", [[PY, "scripts/build.py"], [PY, "scripts/check.py"]]),
+    ("munshi-crm / tests", "munshi-crm", [["node", "--test", "test/crm.test.js", "test/features.test.js", "test/secret.test.js", "test/tenancy.test.js"]]),
+    ("gst-credit-desk / tests", f"{SITE}/projects/gst-credit-desk", [["node", "--test", "test/engine.test.js"]]),
+    ("openpage-studio / tests", "openpage-studio", [["node", "tests/run.mjs"]]),
 ]
-REPOS = ["card-pulse", "complaint-radar", "upi-credit", "india-payments-data", "sql-workbench", "munshi-crm", "expert-copilot-app", SITE, "openpay", "openflow", "buy-me-a-tofu", "openpage-studio"]
+REPOS = ["pocket-bench", "card-pulse", "complaint-radar", "upi-credit", "india-payments-data", "sql-workbench", "munshi-crm", "expert-copilot-app", SITE, "openpay", "openflow", "buy-me-a-tofu", "openpage-studio"]
 
 # ---------- facts ----------
 
 def rerun(repos):
-    """Runs each script. It counts as reproduced only if it exits cleanly and leaves the committed files unchanged."""
-    results = []
+    """Runs each script. It counts as reproduced only if it exits cleanly and leaves the committed files unchanged.
+    Returns the results, and how many tests the test suites reported as passed."""
+    results, tests = [], 0
     for label, folder, script in SCRIPTS:
         cwd = repos / folder
-        before = tracked(cwd)
-        try:
-            ok = subprocess.run([sys.executable, script], cwd=cwd, capture_output=True, timeout=180).returncode == 0 and tracked(cwd) == before
-        except (OSError, subprocess.TimeoutExpired):
-            ok = False
-        results.append((label, ok))
-    return results
+        commands = [[PY, script]] if isinstance(script, str) else script
+        before, ok = tracked(cwd), cwd.is_dir()
+        for command in commands if ok else []:
+            try:
+                run = subprocess.run(command, cwd=cwd, capture_output=True, text=True, timeout=240)
+            except (OSError, subprocess.TimeoutExpired):
+                ok = False; break
+            if run.returncode:
+                ok = False; print(f"FAILED {label}\n{(run.stdout + run.stderr)[-1500:]}", file=sys.stderr); break
+            if label.endswith("tests"):
+                found = re.search(r"^(?:# pass|\u2139 pass) (\d+)$|^(\d+)/\d+ passed", run.stdout, re.M)
+                tests += int(found[1] or found[2]) if found else 0
+        results.append((label, ok and tracked(cwd) == before))
+    return results, tests
 
 
 def tracked(cwd):
@@ -52,10 +69,10 @@ def month(text):
 def datasets(repos):
     d = repos / "india-payments-data" / "data"
     upi, cards = rows(d / "upi_monthly.csv"), rows(d / "card_monthly.csv")
-    issuers, cases = rows(d / "card_issuers_apr2026.csv"), rows(d / "ombudsman_complaints_fy25.csv")
+    issuers, cases = rows(d / "card_issuers_monthly.csv") + rows(d / "card_issuers_apr2026.csv"), rows(d / "ombudsman_complaints_fy25.csv")
     every = upi + cards + issuers + cases
     table = [("UPI, monthly", "NPCI", month(max(r["month"] for r in upi)), len(upi)), ("Cards, monthly", "RBI", month(max(r["month"] for r in cards)), len(cards)),
-             ("Card issuers", "RBI", "Apr 2026", len(issuers)), ("Ombudsman cases", "RBI", "FY2024-25", len(cases))]
+             ("Card issuers", "RBI", month(max(r["month"] for r in rows(d / "card_issuers_monthly.csv"))), len(issuers)), ("Ombudsman cases", "RBI", "FY2024-25", len(cases))]
     return table, len(every), sum(r["source_url"].startswith("http") for r in every)
 
 
@@ -184,7 +201,7 @@ def draw(facts):
     save("dispute-m.svg", 480, 398, title, [T(24, 40, "Card dispute", 22, INK, weight=700), *rail(DISPUTE, 42, 80, 58, True, 20, "9s", DISPUTE_C), T(24, 378, "Demo targets, not a bank's rules", 17, SOFT)])
 
     # one-line status
-    title = f"Weekly check, {day}: {scripts[0]}, {fresh[0]}, {checks_[0]}"
+    title = f"Weekly check, {day}: {scripts[0]}, {facts['tests']} tests passed, {fresh[0]}, {checks_[0]}"
     save("status.svg", 960, 64, title, pills([scripts, fresh, checks_], 16, 16, 14) + [T(936, 38, day, 14, SOFT, "end")])
     m = [x for i, (label, color) in enumerate([scripts, fresh, checks_]) for x in (f'<circle cx="34" cy="{34 + i * 38}" r="6" fill="{color}"/>', T(56, 41 + i * 38, label, 20))]
     save("status-m.svg", 480, 172, title, m + [T(56, 154, f"Checked {day}", 17, SOFT)])
@@ -193,19 +210,19 @@ def draw(facts):
     title = f"{ok} of {total} analysis scripts reran without changing a committed file. {nrows} data rows, {nlinks} with a source link. {len(good)} of {len(have)} repositories with automated checks are passing"
     def col(x, w, head, big, note, color=GREEN):
         return [T(x, 40, head, 15, SOFT), T(x, 84, big, 36, color, weight=700), T(x, 108, note, 14, SOFT), H(x, x + w, 126)]
-    b = [V(320, 0, 372), V(640, 0, 372)] + col(24, 272, "Scripts rerun", f"{ok}/{total}", "no committed file changed", scripts[1])
-    b += [x for i, (n, v) in enumerate(runs) for x in (T(24, 152 + i * 23, n, 14), T(296, 152 + i * 23, "pass" if v else "fail", 14, GREEN if v else RED, "end"))]
+    b = [V(320, 0, 440), V(640, 0, 440)] + col(24, 272, "Scripts rerun", f"{ok}/{total}", "no committed file changed", scripts[1])
+    b += [x for i, (n, v) in enumerate(runs) for x in (T(24, 152 + i * 21.5, n, 13.5), T(296, 152 + i * 21.5, "pass" if v else "fail", 14, GREEN if v else RED, "end"))]
     b += col(344, 272, "Data freshness", f"{nlinks}/{nrows}", "rows link to a source", GREEN if nlinks == nrows else BRASS)
     for i, (n, src, upto, k) in enumerate(table):
         b += [T(344, 154 + i * 48, n, 15), T(616, 154 + i * 48, upto, 15, GREEN, "end"), T(344, 173 + i * 48, f"{src}, {k} rows", 13, SOFT)]
-    b += [H(344, 616, 334), T(344, 357, f"{nq} SQL queries and answers", 14, SOFT)]
+    b += [H(344, 616, 344), T(344, 370, f"{nq} SQL queries and answers", 14, SOFT), T(344, 392, f"{facts['tests']} tests passed in this run", 14, SOFT), T(344, 414, "limits: PORTFOLIO.md", 14, BRASS)]
     b += col(664, 272, "Repo health", f"{len(good)}/{len(have)}", "repos with checks pass", checks_[1])
     word = {"pass": ("pass", GREEN), "fail": ("fail", RED), "none": ("no checks", BRASS), "unknown": ("not read", BRASS)}
-    b += [x for i, (n, v) in enumerate(health.items()) for x in (T(664, 150 + i * 18.6, n.replace(SITE, "website"), 13), T(936, 150 + i * 18.6, word[v][0], 13, word[v][1], "end"))]
-    save("telemetry.svg", 960, 372, title, b)
+    b += [x for i, (n, v) in enumerate(health.items()) for x in (T(664, 152 + i * 21.5, n.replace(SITE, "website"), 13.5), T(936, 152 + i * 21.5, word[v][0], 13, word[v][1], "end"))]
+    save("telemetry.svg", 960, 440, title, b)
     m, y = [], 0
     for head, big, note, color, lines in [("Scripts rerun", f"{ok}/{total}", "no committed file changed", scripts[1], [(n, "pass" if v else "fail", GREEN if v else RED) for n, v in runs]),
-                                          ("Data freshness", f"{nlinks}/{nrows}", "rows link to a source", GREEN, [(n, u, GREEN) for n, _, u, _ in table] + [("SQL queries and answers", nq, GREEN)]),
+                                          ("Data freshness", f"{nlinks}/{nrows}", "rows link to a source", GREEN, [(n, u, GREEN) for n, _, u, _ in table] + [("SQL queries and answers", nq, GREEN), ("Tests passed in this run", facts["tests"], GREEN)]),
                                           ("Repo health", f"{len(good)}/{len(have)}", "repos with checks pass", checks_[1], [(n.replace(SITE, "website"), *word[v]) for n, v in health.items()])]:
         m += [T(24, y + 44, head, 22, INK, weight=700), T(456, y + 52, big, 38, color, "end", 700), T(24, y + 70, note, 17, SOFT), H(24, 456, y + 88)]
         m += [x for i, (n, v, c) in enumerate(lines) for x in (T(24, y + 118 + i * 28, n, 18), T(456, y + 118 + i * 28, v, 18, c, "end"))]
@@ -219,11 +236,34 @@ def draw(facts):
             save(f"rule-{i}{suffix}.svg", w, 48, f"{i:02d} {name}", [F(0, 0, 56, 48, BRASS), F(56, 0, 4, 48, GREEN), T(28, 24 + size * .35, f"{i:02d}", size * .95, DEEP, "middle", 700), T(80, 24 + size * .35, name, size, INK, weight=700)])
 
 
+def export(facts):
+    """The same facts as data and as plain text, for a recruiter, a script or a printer."""
+    info = json.loads((ROOT / "projects.json").read_text(encoding="utf-8"))
+    listed = {p["repo"] for p in info["projects"]}
+    if listed != set(REPOS):
+        sys.exit(f"projects.json and REPOS differ: {sorted(listed ^ set(REPOS))}")
+    me, day = info["person"], facts["utc"]
+    for p in info["projects"]:
+        p["latest_check"] = facts["health"].get(p["repo"], "unknown")
+    proof = {"verified_on": day, "scripts": {k: "pass" if v else "fail" for k, v in facts["runs"]}, "tests_passed_in_this_run": facts["tests"],
+             "data": {"rows": facts["rows"], "rows_with_source_link": facts["links"], "series": [{"name": n, "publisher": s, "up_to": u, "rows": k} for n, s, u, k in facts["table"]]},
+             "person": me, "projects": info["projects"]}
+    (OUT / "proof.json").write_text(json.dumps(proof, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    word = {"pass": "passing", "fail": "FAILING", "none": "no checks", "unknown": "not read"}
+    t = [f"# {me['name']}: project summary", "", f"{' · '.join(me['roles'])}. {me['location']}.", "", f"[Website]({me['site']}) · [CV]({me['cv']}) · [LinkedIn]({me['linkedin']})", "",
+         f"Written by a weekly check. Last verified {day} (UTC): {sum(v for _, v in facts['runs'])} of {len(facts['runs'])} scripts passed, {facts['tests']} tests passed in that run, {facts['links']} of {facts['rows']} data rows link to a source.", "",
+         "| Project | What it is | Status | Checked automatically | Not proven |", "| --- | --- | --- | --- | --- |"]
+    t += [f"| [{p['name']}]({p['url']}) | {p['what']} | {p['status']}, checks {word[p['latest_check']]} | {p['checked']} | {p['limits']} |" for p in info["projects"]]
+    (ROOT / "PORTFOLIO.md").write_text("\n".join(t) + "\n", encoding="utf-8")
+
+
 if __name__ == "__main__":
     a = argparse.ArgumentParser(); a.add_argument("--repos", required=True, type=pathlib.Path); a.add_argument("--health", type=pathlib.Path, help="read check results from a JSON file instead of GitHub")
     args = a.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     table, nrows, nlinks = datasets(args.repos)
-    facts = dict(runs=rerun(args.repos), table=table, rows=nrows, links=nlinks, queries=queries(args.repos), health=json.loads(args.health.read_text()) if args.health else checks(), day=dt.datetime.now(dt.timezone(dt.timedelta(hours=5.5))).strftime("%-d %b %Y"))
+    runs, tests = rerun(args.repos)
+    facts = dict(runs=runs, tests=tests, utc=dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d"), table=table, rows=nrows, links=nlinks, queries=queries(args.repos), health=json.loads(args.health.read_text()) if args.health else checks(), day=dt.datetime.now(dt.timezone(dt.timedelta(hours=5.5))).strftime("%-d %b %Y"))
     draw(facts)
+    export(facts)
     print(json.dumps(facts, indent=1, default=str))
