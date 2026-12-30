@@ -1,58 +1,56 @@
-### I've worked the back office of a credit card. Now I spec the front.
+<!-- The pictures come from scripts/build_profile.py, run weekly by .github/workflows/profile-sync.yml. Edit the text here. -->
+<picture><source media="(max-width: 640px)" srcset="assets/ledger/banner-m.svg"><img src="assets/ledger/banner.svg" alt="Ledger entry. Dr: banking operations received. Cr: payments product paid out. Below it, a simplified UPI payment moves from payer to payee. Open to APM, Associate PM and Product Analyst roles." width="100%"></picture>
 
-**Associate Product Manager (APM) · Product Analyst** for payments and cards
-Noida / Delhi NCR, open to hybrid, remote or relocating · available immediately
+**I ran credit card EMI operations at Axis Bank. Now I turn that work into payments products and analytics.**
 
-**[Portfolio](https://abhinav-tarkar.github.io/?from=github)** · **[CV](https://abhinav-tarkar.github.io/cv/Abhinav-Tarkar-CV.pdf)** · [LinkedIn](https://www.linkedin.com/in/abhinavtarkar/) · [Email](https://abhinav-tarkar.github.io/#contact)
+Noida / Delhi NCR, hybrid or remote · can join immediately
 
-At Axis Bank I processed credit card EMI requests, owned the exception queue and took about 50 cardholder calls a day, on a job an app should do in one tap. Before that I cut average customer response time by 30% at iEnergizer. Now I turn that into product decisions, with public RBI and NPCI data, PRDs and prototypes you can click.
+[**CV (PDF)**](https://abhinav-tarkar.github.io/cv/Abhinav-Tarkar-CV.pdf) &nbsp;·&nbsp; [**LinkedIn**](https://www.linkedin.com/in/abhinavtarkar/) &nbsp;·&nbsp; [**Email**](https://abhinav-tarkar.github.io/#contact) &nbsp;·&nbsp; [Case studies](https://abhinav-tarkar.github.io/?from=github)
 
-```text
-APPROVED                              ABHINAV TARKAR
-credit-card EMI calls a day ............... about 50
-customer tickets a month ...................... 500+
-quality score .................................. 98%
-support response time ................... 30% faster
-published case studies ........................... 4
-----------------------------------------------------
-TOTAL: one product person                    DUE NOW
-```
+| Folio | Dr · what ops taught me | Cr · what I made of it |
+|:--|:--|:--|
+| `01` | **Axis Bank, card EMI (Loan-on-Product).** About 50 calls a day, plus the exception queue | [A PRD for one-tap EMI conversion](https://abhinav-tarkar.github.io/case-studies/credit-line-upi.html) |
+| `02` | **iEnergizer, customer care.** 500+ tickets a month, response time cut by 30% | [A dispute tracker](https://abhinav-tarkar.github.io/complaint-radar/prototype.html) and [the ops queue behind it](https://abhinav-tarkar.github.io/complaint-radar/ops.html) |
+| `03` | **SQL, Python, RBI and NPCI data** | [Source-linked datasets](https://github.com/abhinav-tarkar/india-payments-data) and a [SQL workbench](https://github.com/abhinav-tarkar/sql-workbench) |
 
-### Start here: 2 minutes
+### <picture><source media="(max-width: 640px)" srcset="assets/ledger/rule-1-m.svg"><img src="assets/ledger/rule-1.svg" alt="01 Rails and risk" width="100%"></picture>
 
-1. **[Credit Line on UPI](https://abhinav-tarkar.github.io/case-studies/credit-line-upi.html#summary)**: why banks' UPI credit lines stalled, and what I'd build instead. Two PRDs, six wireframes and a pilot P&L.
-2. **[Card Pulse](https://abhinav-tarkar.github.io/card-pulse/#summary)**: from January to September 2026, India's credit cards rose 7.4% while monthly spend per card fell 5%, from ₹17,145 to ₹16,281. October's festive rebound was only about 3% above October 2025. The answer is a plan for the first 90 days.
+| Project | The question | Data |
+|:--|:--|:--|
+| [**credit-line-on-upi**](https://abhinav-tarkar.github.io/case-studies/credit-line-upi.html) | Why did UPI credit lines stall? Two PRDs and a pilot P&L | `public` NPCI · `assumed` P&L |
+| [card-pulse](https://github.com/abhinav-tarkar/card-pulse) | Are banks issuing cards faster than people use them? | `public` RBI |
+| [complaint-radar](https://github.com/abhinav-tarkar/complaint-radar) | Where does a card dispute get stuck? | `public` RBI · `prototype` sample cases |
+| [upi-credit](https://github.com/abhinav-tarkar/upi-credit) | How does a premium card get onto a UPI QR? | `public` NPCI, RBI |
+| [activation-lab](https://github.com/abhinav-tarkar/abhinav-tarkar.github.io/tree/main/projects/activation-lab) | Did a first-spend nudge work, and was it safe? | `synthetic` 19,900 made-up cards |
 
-### Product and analytics case studies
+<picture><source media="(max-width: 640px)" srcset="assets/ledger/dispute-m.svg"><img src="assets/ledger/dispute.svg" alt="Card dispute, simplified: raised, review, merchant reply, decision, customer told each date. The times are demo targets." width="100%"></picture>
 
-| Project | What it shows | Data |
-|---|---|---|
-| **[Card Pulse](https://abhinav-tarkar.github.io/card-pulse/)** | A 90-day activation plan, with features ranked by RICE | Public: RBI |
-| **[Complaint Radar](https://abhinav-tarkar.github.io/complaint-radar/)** | A clickable dispute tracker, plus the ops team's queue. Card complaints reached 50,811 in FY2024–25, up 20% | Public: RBI. Prototype cases are samples |
-| **[UPI × Credit](https://abhinav-tarkar.github.io/projects/upi-credit/)** | A RuPay companion card, so premium cardholders can pay at any QR | Public: NPCI, RBI |
-| **[Activation Lab](https://abhinav-tarkar.github.io/projects/activation-lab/)** | An A/B test of a first-spend nudge on about 19,900 made-up cardholders. I set the sample size, tests and guardrail, and directed Claude and Julius AI to write and run them | Synthetic |
+### <picture><source media="(max-width: 640px)" srcset="assets/ledger/rule-2-m.svg"><img src="assets/ledger/rule-2.svg" alt="02 Shipped systems" width="100%"></picture>
 
-Also: [CRED](https://abhinav-tarkar.github.io/case-studies/cred.html) and [Amex India](https://abhinav-tarkar.github.io/case-studies/amex-india.html) teardowns, and [SQL Workbench](https://abhinav-tarkar.github.io/sql/). User interviews and usability tests are planned, not run yet.
+| System | What it does | Runs on |
+|:--|:--|:--|
+| [munshi-crm](https://github.com/abhinav-tarkar/munshi-crm) `released` | Turns website signups into leads | Node.js, SQLite, no npm packages. Self-hosted |
+| [expert-copilot](https://github.com/abhinav-tarkar/expert-copilot-app) `live` | Checks GST invoices, rent agreements and insurance claims | Next.js, TypeScript. [Open it](https://abhinav-tarkar.github.io/expert-copilot-app/) |
+| [datapath](https://github.com/abhinav-tarkar/abhinav-tarkar.github.io/tree/main/datapath) `live` | Teaches data analysis in the browser | JavaScript, SQLite and Python in the page. [Open it](https://abhinav-tarkar.github.io/datapath/) |
 
-### Software I've built
+### <picture><source media="(max-width: 640px)" srcset="assets/ledger/rule-3-m.svg"><img src="assets/ledger/rule-3.svg" alt="03 Reproducible labs" width="100%"></picture>
 
-| Project | Status |
-|---|---|
-| [Expert Copilot](https://abhinav-tarkar.github.io/products/expert-copilot/): guided checks for GST invoices, rent agreements and insurance claims | ![status: live](https://img.shields.io/badge/status-live-2ea44f?style=flat-square) |
-| [Munshi CRM](https://abhinav-tarkar.github.io/products/munshi-crm/): turns website signups into leads | ![status: released](https://img.shields.io/badge/status-released-2ea44f?style=flat-square) |
-| [OpenPage Studio](https://abhinav-tarkar.github.io/products/openpage-studio/): a website builder in the browser | ![status: live](https://img.shields.io/badge/status-live-2ea44f?style=flat-square) |
-| [OpenPay](https://abhinav-tarkar.github.io/products/openpay/): a payment gateway on simulated banks. No real money moves | ![status: prototype](https://img.shields.io/badge/status-prototype-d4a72c?style=flat-square) |
-| [Buy Me a Tofu](https://abhinav-tarkar.github.io/products/buy-me-a-tofu/) and [OpenFlow](https://abhinav-tarkar.github.io/products/openflow/) | ![status: side builds](https://img.shields.io/badge/status-side_builds-8b949e?style=flat-square) |
+<picture><source media="(max-width: 640px)" srcset="assets/ledger/status-m.svg"><img src="assets/ledger/status.svg" alt="Weekly check: scripts rerun, data freshness and repository checks. Open the full check below for each result." width="100%"></picture>
 
-**How I work** · I ask "why?" until the data answers · I write the PRD before the pitch deck · I read support tickets like user research
+Every Monday a free GitHub Action reruns my analysis scripts and redraws this. A failure would show here too.
 
-**Toolkit**
+<details>
+<summary><b>Open the full check</b></summary>
+<br>
 
-| | |
-|---|---|
-| **Analytics** | SQL · Advanced Excel · funnel and cohort analysis · dashboards and MIS |
-| **Experimentation** | A/B test design · sample sizing · primary metrics and guardrails · z-test, Welch's test, confidence intervals |
-| **Product** | PRDs and user stories · RICE prioritisation · prototyping · usability testing · success metrics |
-| **Business analysis** | Requirements gathering · BRD / FRD · process mapping · gap analysis · UAT · stakeholder management |
-| **Domain** | Credit cards and EMI lending · repayments and collections · UPI and payments · disputes and chargebacks · RBI compliance |
-| **Tools** | SQLite · Excel · Zendesk · Notion · GitHub · Claude and Julius AI, used daily to write and run the queries and statistics I specify |
+<picture><source media="(max-width: 640px)" srcset="assets/ledger/telemetry-m.svg"><img src="assets/ledger/telemetry.svg" alt="Each script, dataset and repository with its latest result." width="100%"></picture>
+
+</details>
+
+**Experimental rails:** [openpay](https://github.com/abhinav-tarkar/openpay) `prototype` payment gateway on simulated banks · [buy-me-a-tofu](https://github.com/abhinav-tarkar/buy-me-a-tofu) `not launched` UPI support for creators · [openflow](https://github.com/abhinav-tarkar/openflow) `experiment` self-hosted voice typing
+
+### <picture><source media="(max-width: 640px)" srcset="assets/ledger/rule-4-m.svg"><img src="assets/ledger/rule-4.svg" alt="04 Ops to product proof" width="100%"></picture>
+
+- **Where I'd stop.** The [UPI credit line pilot](https://abhinav-tarkar.github.io/case-studies/credit-line-upi.html#pilot-economics) ends if losses pass about 4.6% of balances, on my assumptions.
+- **What a test couldn't prove.** My [A/B test](https://abhinav-tarkar.github.io/projects/activation-lab/) lifted activation, but was too small to rule out a small rise in late payments. I say so in the decision.
+- **What isn't done.** User interviews and usability tests are planned, not run.
