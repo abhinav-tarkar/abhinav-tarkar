@@ -21,13 +21,11 @@ SCRIPTS = [  # (label, folder, script), or a list of full commands instead of th
     ("complaint-radar / validate", "complaint-radar", "validate.py"), ("complaint-radar / analysis", "complaint-radar", "analysis.py"),
     ("upi-credit / analysis", "upi-credit", "analysis.py"), ("payments-data / validate", "india-payments-data", "scripts/validate.py"),
     ("sql-workbench / run", "sql-workbench", "run.py"), ("activation-lab / generate", LAB, "generate.py"), ("activation-lab / analysis", LAB, "analysis.py"),
-    # Builds the website twice, compares the results, and checks headers, library fingerprints and app permissions.
-    ("pocket-bench / rebuild", "pocket-bench", [[PY, "scripts/build.py"], [PY, "scripts/check.py"]]),
     ("munshi-crm / tests", "munshi-crm", [["node", "--test", "test/crm.test.js", "test/features.test.js", "test/secret.test.js", "test/tenancy.test.js"]]),
     ("gst-credit-desk / tests", f"{SITE}/projects/gst-credit-desk", [["node", "--test", "test/engine.test.js"]]),
-    ("openpage-studio / tests", "openpage-studio", [["node", "tests/run.mjs"]]),
 ]
-REPOS = ["pocket-bench", "card-pulse", "complaint-radar", "upi-credit", "india-payments-data", "sql-workbench", "munshi-crm", "expert-copilot-app", SITE, "openpay", "openflow", "buy-me-a-tofu", "openpage-studio"]
+# Only what is still developed. The "archived" list in projects.json is named in PORTFOLIO.md but never counted as checked.
+REPOS = ["card-pulse", "complaint-radar", "upi-credit", "india-payments-data", "sql-workbench", SITE, "munshi-crm", "expert-copilot-app"]
 
 # ---------- facts ----------
 
@@ -247,13 +245,14 @@ def export(facts):
         p["latest_check"] = facts["health"].get(p["repo"], "unknown")
     proof = {"verified_on": day, "scripts": {k: "pass" if v else "fail" for k, v in facts["runs"]}, "tests_passed_in_this_run": facts["tests"],
              "data": {"rows": facts["rows"], "rows_with_source_link": facts["links"], "series": [{"name": n, "publisher": s, "up_to": u, "rows": k} for n, s, u, k in facts["table"]]},
-             "person": me, "projects": info["projects"]}
+             "person": me, "projects": info["projects"], "archived": info["archived"]}
     (OUT / "proof.json").write_text(json.dumps(proof, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
     word = {"pass": "passing", "fail": "FAILING", "none": "no checks", "unknown": "not read"}
     t = [f"# {me['name']}: project summary", "", f"{' · '.join(me['roles'])}. {me['location']}.", "", f"[Website]({me['site']}) · [CV]({me['cv']}) · [LinkedIn]({me['linkedin']})", "",
          f"Written by a weekly check. Last verified {day} (UTC): {sum(v for _, v in facts['runs'])} of {len(facts['runs'])} scripts passed, {facts['tests']} tests passed in that run, {facts['links']} of {facts['rows']} data rows link to a source.", "",
          "| Project | What it is | Status | Checked automatically | Not proven |", "| --- | --- | --- | --- | --- |"]
     t += [f"| [{p['name']}]({p['url']}) | {p['what']} | {p['status']}, checks {word[p['latest_check']]} | {p['checked']} | {p['limits']} |" for p in info["projects"]]
+    t += ["", "**Older side builds, no longer developed and not checked:** " + " · ".join(f"[{p['name']}]({p['url']})" for p in info["archived"]) + "."]
     (ROOT / "PORTFOLIO.md").write_text("\n".join(t) + "\n", encoding="utf-8")
 
 

@@ -10,12 +10,10 @@
   "sql-workbench / run": "pass",
   "activation-lab / generate": "pass",
   "activation-lab / analysis": "pass",
-  "pocket-bench / rebuild": "pass",
   "munshi-crm / tests": "pass",
-  "gst-credit-desk / tests": "pass",
-  "openpage-studio / tests": "pass"
+  "gst-credit-desk / tests": "pass"
  },
- "tests_passed_in_this_run": 77,
+ "tests_passed_in_this_run": 62,
  "data": {
   "rows": 41,
   "rows_with_source_link": 41,
@@ -94,7 +92,7 @@
    "name": "India Payments Data",
    "status": "live",
    "what": "Source-linked RBI and NPCI datasets. The single source for four projects",
-   "url": "https://github.com/abhinav-tarkar/india-payments-data",
+   "url": "https://abhinav-tarkar.github.io/data/",
    "checked": "Columns, ranges, order, links, and that every copy matches",
    "limits": "10 to 11 months per series, mostly from press reports",
    "latest_check": "pass"
@@ -103,7 +101,7 @@
    "repo": "sql-workbench",
    "name": "SQL Workbench",
    "status": "live",
-   "what": "Six worked queries and eight exercises on payments data",
+   "what": "Six worked queries and eight exercises on payments data, live in the page",
    "url": "https://abhinav-tarkar.github.io/sql/",
    "checked": "Every query and answer runs",
    "limits": "Small tables, so speed is not tested",
@@ -117,16 +115,6 @@
    "url": "https://abhinav-tarkar.github.io/",
    "checked": "Links, GST engine tests, Activation Lab results reproduced",
    "limits": "GST tool not tried on a real company file. A/B test data is synthetic",
-   "latest_check": "pass"
-  },
-  {
-   "repo": "pocket-bench",
-   "name": "Pocket Bench",
-   "status": "live",
-   "what": "219 tools for PDFs, photos, money and study that run on the person's own device",
-   "url": "https://abhinav-tarkar.github.io/pocket-bench/",
-   "checked": "Same source gives the same website, headers, library fingerprints, no internet permission",
-   "limits": "Tested on emulated phones, not real ones. No signed Android release yet",
    "latest_check": "pass"
   },
   {
@@ -148,46 +136,38 @@
    "checked": "Rule engine and quote checks, in its own workflow",
    "limits": "Not legal or tax advice. AI answers are not graded",
    "latest_check": "pass"
+  }
+ ],
+ "archived": [
+  {
+   "repo": "pocket-bench",
+   "name": "Pocket Bench",
+   "what": "Offline PDF, photo and money tools",
+   "url": "https://abhinav-tarkar.github.io/pocket-bench/"
   },
   {
    "repo": "openpage-studio",
    "name": "OpenPage Studio",
-   "status": "live",
-   "what": "A website builder that runs in the browser and exports clean files",
-   "url": "https://abhinav-tarkar.github.io/openpage-studio/",
-   "checked": "Rendering, export, safety and contrast tests",
-   "limits": "One page per project. Screens have no automated tests",
-   "latest_check": "pass"
+   "what": "A website builder that runs in the browser",
+   "url": "https://abhinav-tarkar.github.io/openpage-studio/"
   },
   {
    "repo": "openpay",
    "name": "OpenPay",
-   "status": "prototype",
    "what": "A payment gateway with a double-entry ledger on simulated banks",
-   "url": "https://abhinav-tarkar.github.io/products/openpay/",
-   "checked": "End-to-end tests on PostgreSQL, in its own workflow",
-   "limits": "No real bank, card network or UPI. No real money moves",
-   "latest_check": "pass"
+   "url": "https://abhinav-tarkar.github.io/products/openpay/"
   },
   {
    "repo": "buy-me-a-tofu",
    "name": "Buy Me a Tofu",
-   "status": "not launched",
-   "what": "UPI and card support for creators, paid straight into their own account",
-   "url": "https://abhinav-tarkar.github.io/products/buy-me-a-tofu/",
-   "checked": "Unit, database and browser tests, in its own workflow",
-   "limits": "Never used with real payments. English only for now",
-   "latest_check": "pass"
+   "what": "UPI support for creators. Never launched",
+   "url": "https://abhinav-tarkar.github.io/products/buy-me-a-tofu/"
   },
   {
    "repo": "openflow",
    "name": "OpenFlow",
-   "status": "experiment",
-   "what": "Self-hosted voice typing with a shared server",
-   "url": "https://abhinav-tarkar.github.io/projects/openflow/demo.html",
-   "checked": "39 tests with stand-in models, in its own workflow",
-   "limits": "Real speech quality and speed not measured",
-   "latest_check": "pass"
+   "what": "Self-hosted voice typing",
+   "url": "https://abhinav-tarkar.github.io/projects/openflow/demo.html"
   }
  ]
 }

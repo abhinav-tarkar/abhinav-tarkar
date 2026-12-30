@@ -38,7 +38,7 @@ jobs:
       - name: Clone the public repositories
         run: |
           mkdir -p "$RUNNER_TEMP/repos" && cd "$RUNNER_TEMP/repos"
-          for r in card-pulse complaint-radar upi-credit india-payments-data sql-workbench pocket-bench munshi-crm openpage-studio; do git clone -q --depth 1 "https://github.com/abhinav-tarkar/$r"; done
+          for r in card-pulse complaint-radar upi-credit india-payments-data sql-workbench munshi-crm; do git clone -q --depth 1 "https://github.com/abhinav-tarkar/$r"; done
           git clone -q --depth 1 --filter=blob:none --sparse https://github.com/abhinav-tarkar/abhinav-tarkar.github.io
           git -C abhinav-tarkar.github.io sparse-checkout set projects/activation-lab projects/gst-credit-desk
       - name: Rerun the scripts and redraw
