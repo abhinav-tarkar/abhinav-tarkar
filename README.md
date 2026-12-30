@@ -9,7 +9,7 @@ Noida / Delhi NCR, hybrid or remote · can join immediately
 
 | Folio | Dr · what ops taught me | Cr · what I made of it |
 |:--|:--|:--|
-| `01` | **Axis Bank, card EMI (Loan-on-Product).** About 50 calls a day, plus the exception queue | [A PRD for one-tap EMI conversion](https://abhinav-tarkar.github.io/case-studies/credit-line-upi.html) |
+| `01` | **Axis Bank, credit card operations.** About 50 calls a day on EMIs and new cards, plus the EMI exception queue | [A PRD for one-tap EMI conversion](https://abhinav-tarkar.github.io/case-studies/credit-line-upi.html) |
 | `02` | **iEnergizer, customer care.** 500+ tickets a month, response time cut by 30% | [A dispute tracker](https://abhinav-tarkar.github.io/complaint-radar/prototype.html) and [the ops queue behind it](https://abhinav-tarkar.github.io/complaint-radar/ops.html) |
 | `03` | **SQL, Python, RBI and NPCI data** | [Source-linked datasets](https://github.com/abhinav-tarkar/india-payments-data) and a [SQL workbench](https://github.com/abhinav-tarkar/sql-workbench) |
 
