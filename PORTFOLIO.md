@@ -4,7 +4,7 @@ APM · Associate PM · Product Analyst. Noida / Delhi NCR, hybrid or remote.
 
 [Website](https://abhinav-tarkar.github.io/) · [CV](https://abhinav-tarkar.github.io/cv/Abhinav-Tarkar-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/abhinavtarkar/)
 
-Written by a weekly check. Last verified 2026-12-30 (UTC): 11 of 11 scripts passed, 62 tests passed in that run, 41 of 41 data rows link to a source.
+Written by a weekly check. Last verified 2026-12-31 (UTC): 11 of 11 scripts passed, 62 tests passed in that run, 41 of 41 data rows link to a source.
 
 | Project | What it is | Status | Checked automatically | Not proven |
 | --- | --- | --- | --- | --- |
