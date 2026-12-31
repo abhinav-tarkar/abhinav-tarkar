@@ -98,7 +98,7 @@ def checks():
 # ---------- drawing ----------
 
 # Gold is money received (Dr), emerald is money paid out or settled (Cr), coral is a problem.
-BG, PANEL, RULE, INK, SOFT, GREEN, BRASS, RED = "#1b2120", "#262e2c", "#414c48", "#f6f8f5", "#b6c2bc", "#34d399", "#f4c152", "#ff8a70"
+BG, PANEL, RULE, INK, SOFT, GREEN, BRASS, RED = "#1b2120", "#262e2c", "#414c48", "#f6f8f5", "#b6c2bc", "#8fb8a0", "#c9ae78", "#cf9a8e"
 DEEP = "#0f1a16"  # text on gold and emerald
 STYLE = """text{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}
 .p{animation:p var(--t,6s) linear infinite;opacity:0}.b{animation:b var(--t,6s) linear infinite}
