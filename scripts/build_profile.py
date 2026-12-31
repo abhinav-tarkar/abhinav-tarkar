@@ -24,7 +24,7 @@ SCRIPTS = [  # (label, folder, script), or a list of full commands instead of th
     ("munshi-crm / tests", "munshi-crm", [["node", "--test", "test/crm.test.js", "test/features.test.js", "test/secret.test.js", "test/tenancy.test.js"]]),
     ("gst-credit-desk / tests", f"{SITE}/projects/gst-credit-desk", [["node", "--test", "test/engine.test.js"]]),
 ]
-# Only what is still developed. The "archived" list in projects.json is named in PORTFOLIO.md but never counted as checked.
+# Only what is still developed. An entry in the "archived" list of projects.json is named in PORTFOLIO.md but never counted as checked.
 REPOS = ["card-pulse", "complaint-radar", "upi-credit", "india-payments-data", "sql-workbench", SITE, "munshi-crm", "expert-copilot-app"]
 
 # ---------- facts ----------
@@ -252,7 +252,8 @@ def export(facts):
          f"Written by a weekly check. Last verified {day} (UTC): {sum(v for _, v in facts['runs'])} of {len(facts['runs'])} scripts passed, {facts['tests']} tests passed in that run, {facts['links']} of {facts['rows']} data rows link to a source.", "",
          "| Project | What it is | Status | Checked automatically | Not proven |", "| --- | --- | --- | --- | --- |"]
     t += [f"| [{p['name']}]({p['url']}) | {p['what']} | {p['status']}, checks {word[p['latest_check']]} | {p['checked']} | {p['limits']} |" for p in info["projects"]]
-    t += ["", "**Older side builds, no longer developed and not checked:** " + " · ".join(f"[{p['name']}]({p['url']})" for p in info["archived"]) + "."]
+    if info["archived"]:
+        t += ["", "**Older side builds, no longer developed and not checked:** " + " · ".join(f"[{p['name']}]({p['url']})" for p in info["archived"]) + "."]
     (ROOT / "PORTFOLIO.md").write_text("\n".join(t) + "\n", encoding="utf-8")
 
 

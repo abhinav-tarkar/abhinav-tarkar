@@ -138,36 +138,5 @@
    "latest_check": "pass"
   }
  ],
- "archived": [
-  {
-   "repo": "pocket-bench",
-   "name": "Pocket Bench",
-   "what": "Offline PDF, photo and money tools",
-   "url": "https://abhinav-tarkar.github.io/pocket-bench/"
-  },
-  {
-   "repo": "openpage-studio",
-   "name": "OpenPage Studio",
-   "what": "A website builder that runs in the browser",
-   "url": "https://abhinav-tarkar.github.io/openpage-studio/"
-  },
-  {
-   "repo": "openpay",
-   "name": "OpenPay",
-   "what": "A payment gateway with a double-entry ledger on simulated banks",
-   "url": "https://abhinav-tarkar.github.io/products/openpay/"
-  },
-  {
-   "repo": "buy-me-a-tofu",
-   "name": "Buy Me a Tofu",
-   "what": "UPI support for creators. Never launched",
-   "url": "https://abhinav-tarkar.github.io/products/buy-me-a-tofu/"
-  },
-  {
-   "repo": "openflow",
-   "name": "OpenFlow",
-   "what": "Self-hosted voice typing",
-   "url": "https://abhinav-tarkar.github.io/projects/openflow/demo.html"
-  }
- ]
+ "archived": []
 }

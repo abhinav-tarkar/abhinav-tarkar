@@ -49,8 +49,6 @@ Every Monday a free GitHub Action reruns my analysis scripts and two test suites
 
 **What this does and doesn't prove.** A pass means the scripts ran, the tests passed and no committed file changed. It does not mean real users, payments or companies have tested it. [PORTFOLIO.md](PORTFOLIO.md) lists the limits of each project in one printable table, and [proof.json](assets/ledger/proof.json) has the same facts as data.
 
-**Older side builds, no longer developed:** [openpay](https://github.com/abhinav-tarkar/openpay) payment gateway on simulated banks · [pocket-bench](https://github.com/abhinav-tarkar/pocket-bench) offline tools · [openpage-studio](https://github.com/abhinav-tarkar/openpage-studio) website builder · [buy-me-a-tofu](https://github.com/abhinav-tarkar/buy-me-a-tofu) creator support, never launched · [openflow](https://github.com/abhinav-tarkar/openflow) voice typing. The weekly check does not cover them.
-
 ### <picture><source media="(max-width: 640px)" srcset="assets/ledger/rule-4-m.svg"><img src="assets/ledger/rule-4.svg" alt="04 Ops to product proof" width="100%"></picture>
 
 - **Where I'd stop.** The [UPI credit line pilot](https://abhinav-tarkar.github.io/case-studies/credit-line-upi.html#pilot-economics) ends if losses pass about 4.6% of balances, on my assumptions.

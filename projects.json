@@ -10,11 +10,5 @@
     { "repo": "munshi-crm", "name": "Munshi CRM", "status": "released", "what": "Turns website signups into leads. Self-hosted, no npm packages", "url": "https://abhinav-tarkar.github.io/products/munshi-crm/", "checked": "Server tests, including separation between companies", "limits": "Screens have no automated tests" },
     { "repo": "expert-copilot-app", "name": "Expert Copilot", "status": "live", "what": "Checks GST invoices, rent agreements and insurance claims, with a person signing off", "url": "https://abhinav-tarkar.github.io/expert-copilot-app/", "checked": "Rule engine and quote checks, in its own workflow", "limits": "Not legal or tax advice. AI answers are not graded" }
   ],
-  "archived": [
-    { "repo": "pocket-bench", "name": "Pocket Bench", "what": "Offline PDF, photo and money tools", "url": "https://abhinav-tarkar.github.io/pocket-bench/" },
-    { "repo": "openpage-studio", "name": "OpenPage Studio", "what": "A website builder that runs in the browser", "url": "https://abhinav-tarkar.github.io/openpage-studio/" },
-    { "repo": "openpay", "name": "OpenPay", "what": "A payment gateway with a double-entry ledger on simulated banks", "url": "https://abhinav-tarkar.github.io/products/openpay/" },
-    { "repo": "buy-me-a-tofu", "name": "Buy Me a Tofu", "what": "UPI support for creators. Never launched", "url": "https://abhinav-tarkar.github.io/products/buy-me-a-tofu/" },
-    { "repo": "openflow", "name": "OpenFlow", "what": "Self-hosted voice typing", "url": "https://abhinav-tarkar.github.io/projects/openflow/demo.html" }
-  ]
+  "archived": []
 }
