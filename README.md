@@ -11,7 +11,7 @@ Noida / Delhi NCR, hybrid or remote · can join immediately
 |:--|:--|:--|
 | `01` | **Axis Bank, credit card operations.** About 50 calls a day on EMIs and new cards, plus the EMI exception queue | [A PRD for one-tap EMI conversion](https://abhinav-tarkar.github.io/case-studies/credit-line-upi.html) |
 | `02` | **iEnergizer, customer care.** 500+ tickets a month, response time cut by 30% | [A dispute tracker](https://abhinav-tarkar.github.io/complaint-radar/prototype.html) and [the ops queue behind it](https://abhinav-tarkar.github.io/complaint-radar/ops.html) |
-| `03` | **SQL, Python, RBI and NPCI data** | [Source-linked datasets](https://github.com/abhinav-tarkar/india-payments-data), the one source for the card, complaint, UPI and SQL work, and a [SQL workbench](https://github.com/abhinav-tarkar/sql-workbench) |
+| `03` | **SQL, RBI and NPCI data** | [Source-linked datasets](https://github.com/abhinav-tarkar/india-payments-data), the one source for the card, complaint, UPI and SQL work, and a [SQL workbench](https://github.com/abhinav-tarkar/sql-workbench) |
 
 ### <picture><source media="(max-width: 640px)" srcset="assets/ledger/rule-1-m.svg"><img src="assets/ledger/rule-1.svg" alt="01 Rails and risk" width="100%"></picture>
 
@@ -31,7 +31,7 @@ Noida / Delhi NCR, hybrid or remote · can join immediately
 |:--|:--|:--|
 | [munshi-crm](https://github.com/abhinav-tarkar/munshi-crm) `released` | Turns website signups into leads | Node.js, SQLite, no npm packages. Self-hosted |
 | [expert-copilot](https://github.com/abhinav-tarkar/expert-copilot-app) `live` | Checks GST invoices, rent agreements and insurance claims | Next.js, TypeScript. [Open it](https://abhinav-tarkar.github.io/expert-copilot-app/) |
-| [datapath](https://github.com/abhinav-tarkar/abhinav-tarkar.github.io/tree/main/datapath) `live` | Teaches data analysis in the browser | JavaScript, SQLite and Python in the page. [Open it](https://abhinav-tarkar.github.io/datapath/) |
+| [datapath](https://github.com/abhinav-tarkar/abhinav-tarkar.github.io/tree/main/datapath) `live` | Teaches data analysis in the browser | JavaScript and SQLite in the page. [Open it](https://abhinav-tarkar.github.io/datapath/) |
 
 ### <picture><source media="(max-width: 640px)" srcset="assets/ledger/rule-3-m.svg"><img src="assets/ledger/rule-3.svg" alt="03 Reproducible labs" width="100%"></picture>
 
